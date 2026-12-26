@@ -1,0 +1,9 @@
+{
+  "name": "find-book-browser-tests",
+  "private": true,
+  "scripts": {
+    "test": "node room-browser.cjs",
+    "test:portrait": "node room-portrait.cjs"
+  },
+  "devDependencies": {"puppeteer-core":"24.31.0"}
+}

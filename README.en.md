@@ -1,6 +1,6 @@
 # Find Book · The Afternoon Reading Room
 
-[简体中文](README.md) · **English**　｜　[Try it online](https://shengyimoshi.cn/findall/) · [Shengyi Moshi](https://shengyimoshi.cn/)
+[简体中文](README.md) · **English**　｜　[Try it online](https://shengyimoshi.cn/findall/) · [Shengyi Moshi](https://shengyimoshi.cn/) · [Download Blender files](https://github.com/add-xylitol/find-book/archive/refs/tags/blender-v1.zip)
 
 Give the cat a title, an author or a clue. It runs to the shelves and looks back if you need to choose between books with the same title. Once a file is ready, it carries the book back to you.
 

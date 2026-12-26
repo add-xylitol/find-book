@@ -1,0 +1,74 @@
+<view class="wrap">
+ <view class="line"><text class="brand">找一切</text><text id="tab" class="link" bindtap="tab">{{tab==='search'?'我的清单 · '+saved.length:'返回找书'}}</text></view>
+ <block wx:if="{{tab==='search'}}">
+  <view class="edition">电子书检索　 /　 PDF　 EPUB</view>
+  <view class="title">今天想读什么？</view>
+  <textarea focus="{{editing}}" selection-start="{{selStart}}" selection-end="{{selEnd}}" id="query" value="{{text}}" bindinput="type" maxlength="1800" placeholder="输入作者、书名、ISBN，或你记得的一段情节" />
+  <view class="line"><text class="muted">每次最多 10 本</text><text class="link link-clear" bindtap="clear">清空</text></view>
+  <view wx:if="{{error}}" class="warning">{{error}}</view>
+  <button id="search" class="main" bindtap="search">开始找书　→</button>
+  <block wx:if="{{!rows.length}}">
+    <view class="muted sub">试试直接下载</view>
+    <view class="covers">
+     <view class="jacket blue" data-i="3" bindtap="example"><text>红楼梦</text><view>曹雪芹</view></view>
+     <view class="jacket jade" data-i="8" bindtap="example"><text>道德经</text><view>老子</view></view>
+     <view class="jacket copper" data-i="5" bindtap="example"><text>Pride and Prejudice</text><view>Jane Austen</view></view>
+    </view>
+    <view class="muted sub">更多找法</view>
+    <block wx:for="{{examples}}" wx:key="*this">
+     <view wx:if="{{index<3 || index===4}}" class="example line" data-i="{{index}}" bindtap="example"><text>{{index===0?'暗时间、真需求 PDF、动手学深度学习':item}}</text><text class="link">↗</text></view>
+    </block>
+  </block>
+  <view wx:else class="muted sub">已处理 {{finished}} / {{rows.length}} 本 {{pending?"· "+pending+" 本待确认":""}}</view>
+  <view class="row" wx:for="{{rows}}" wx:key="i" wx:for-item="row" wx:for-index="i">
+   <view class="line"><text class="status">{{row.label}}</text><text class="muted">第 {{i+1}} 本</text></view>
+   <view class="query" wx:if="{{row.state!=='download'}}">{{row.selected?row.selected.title:(row.series|| (row.writer?row.writer+'的作品':row.q))}}</view>
+   <view wx:if="{{row.selected && row.state!=='download'}}" class="status">已选 · {{row.selected.author}}</view>
+   <view wx:if="{{row.state!=='loading' && row.state!=='download'}}" class="muted">{{row.message}}</view>
+   <view class="trace working" wx:if="{{row.state==='loading'}}">
+    <view class="motion"><view class="leaf left"></view><view class="leaf right"></view><view class="leaf turn"></view></view>
+    <view wx:if="{{row.trace}}" class="rail"><view wx:for="{{row.trace.stages}}" wx:key="*this" class="tick {{index<=row.trace.step?'on':''}}">{{item}}</view></view>
+    <view class="signal"><view class="light"></view><text>{{row.trace.reconnecting?'网络有点慢，正在重连':(row.trace.switching?'正在尝试其他书源…':(row.trace?'正在'+row.trace.stages[row.trace.step]+'…':'正在找书…'))}}</text></view>
+    <view class="beam"></view>
+   </view>
+   <view class="item" wx:for="{{row.items}}" wx:key="rowKey" wx:for-index="j">
+    <view class="book">{{item.title}}</view><view class="muted">{{item.note}}</view>
+    <view class="muted" wx:if="{{item.isbn}}">ISBN {{item.isbn}}</view>
+    <view wx:if="{{item.files.length}}" class="downloads">
+      <button class="get get-{{file.format}}" wx:for="{{item.files}}" wx:key="path" wx:for-item="file" bindtap="download" data-path="{{file.path}}" data-size="{{file.bytes}}" data-name="{{file.name}}" data-format="{{file.format}}">
+        <view class="fmt">{{downloading===file.path?'下载中 '+percent+'%':(pausedPath===file.path?'继续下载 '+file.format:'↓ '+file.format)}}</view>
+        <view class="bytes">{{file.pages?file.pages+' 页 · ':''}}{{file.size}}</view>
+      </button>
+    </view>
+    <block wx:for="{{item.files}}" wx:key="path" wx:for-item="file">
+     <view wx:if="{{lastFile.path===file.path}}" class="filedone">
+       <text>{{file.format}} 已下载</text><text wx:if="{{file.format==='PDF'}}" class="link" bindtap="openFile">打开</text><text class="link" bindtap="exportFile">导出文件</text>
+     </view>
+    </block>
+    <view wx:if="{{item.files.length && downloadError}}" class="warning">{{downloadError}}</view>
+    <view class="tools">
+      <button wx:if="{{row.state==='confirm'}}" class="main confirm" data-op="select" data-i="{{i}}" data-j="{{j}}" bindtap="action">{{row.alternateFormat==='PDF'?'改取 PDF':row.intent==='acquire'?'继续取书':item.ready?'查看下载':'选这本，继续找'}}　→</button>
+      <text wx:elif="{{row.state==='choose'}}" class="link choose" data-op="select" data-i="{{i}}" data-j="{{j}}" bindtap="action">选此版本</text>
+      <text wx:else class="link save" data-op="save" data-i="{{i}}" data-j="{{j}}" bindtap="action">{{item.saved?'已保存 · 移除':'存到清单'}}</text>
+      <text class="link" wx:if="{{item.isbn}}" data-value="{{item.isbn}}" bindtap="copy">复制书号</text>
+    </view>
+   </view>
+   <view class="tools">
+     <text class="link reselect" wx:if="{{row.prompt && row.state!=='loading'}}" data-op="reset" data-i="{{i}}" bindtap="action">重新选择</text>
+     <text class="link" wx:if="{{row.tryFormat==='PDF'}}" data-op="changeFormat" data-i="{{i}}" bindtap="action">改找 PDF</text>
+     <text class="link edit" wx:if="{{row.state==='confirm'||row.state==='missing'||row.state==='clarify'||row.state==='retry'||row.state==='conflict'||row.state==='invalid'}}" data-op="edit" data-i="{{i}}" bindtap="action">{{row.state==='confirm'?'都不是，补充线索':'修改线索'}}</text>
+   </view>
+   <text class="link" wx:if="{{row.options}}" data-op="reset" data-i="{{i}}" bindtap="action">重选版本</text>
+   <text class="link retry" wx:if="{{row.canCheck && !row.tryFormat}}" data-op="retry" data-i="{{i}}" bindtap="action">{{row.retryLabel}}</text>
+  </view>
+ </block>
+ <block wx:else>
+   <view class="title">我的清单</view><view class="muted" wx:if="{{!saved.length}}">还没有保存的书目。</view>
+   <view wx:for="{{saved}}" wx:key="key" class="row saved">
+    <view class="status">{{item.label}} · 保存时</view><view class="book">{{item.item.title}}</view><view>{{item.item.note}}</view>
+    <view class="muted" wx:if="{{item.item.isbn}}">ISBN {{item.item.isbn}}</view>
+    <view class="tools"><text class="link" data-op="refind" data-i="{{index}}" bindtap="action">重新查找</text><text class="link remove" data-op="drop" data-i="{{index}}" bindtap="action">移除</text></view>
+   </view>
+ </block>
+ <view class="muted foot">查到文件后，点 PDF 或 EPUB 下载。清单保存在本设备。</view>
+</view>

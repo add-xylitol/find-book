@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>找一切 · 找书</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        --ink: #102d4c;
+        --blue: #224de0;
+        --line: #dce4f4;
+        --muted: #526782;
+        margin: 0;
+        background: #f3f7ff;
+        color: var(--ink);
+        font:
+          15px/1.6 "PingFang SC",
+          system-ui,
+          sans-serif;
+      }
+      button,
+      textarea {
+        font: inherit;
+        color: inherit;
+      }
+      button,
+      a {
+        cursor: pointer;
+        border: 0;
+        background: none;
+        color: var(--blue);
+        padding: 6px 0;
+        text-decoration: none;
+      }
+      button:hover,
+      a:hover {
+        text-decoration: underline;
+      }
+      button:focus-visible,
+      a:focus-visible,
+      textarea:focus-visible {
+        outline: 3px solid coral;
+        outline-offset: 3px;
+      }
+      header,
+      .space,
+      .brand,
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      header,
+      .space {
+        justify-content: space-between;
+      }
+      header {
+        margin: 0 auto 62px;
+        border-bottom: 1px solid var(--line);
+        padding: 21px 0;
+      }
+      main {
+        max-width: 1080px;
+        margin: auto;
+        padding: 0 34px 100px;
+      }
+      section {
+        display: grid;
+        grid-template-columns: 2fr 3fr;
+        gap: 7%;
+        align-items: start;
+      }
+      h1,
+      h2,
+      p,
+      h3 {
+        margin: 0;
+      }
+      .brand {
+        font-size: 19px;
+        font-weight: 700;
+      }
+      svg {
+        width: 35px;
+      }
+      h1 {
+        font-size: 38px;
+        letter-spacing: -0.03em;
+        line-height: 1.3;
+        margin: 0 0 9px;
+      }
+      h2 {
+        font-size: 23px;
+      }
+      h3 {
+        font-size: 17px;
+      }
+      small,
+      .note {
+        color: var(--muted);
+        font-size: 13px;
+      }
+      textarea {
+        width: 100%;
+        border: 1px solid var(--blue);
+        border-radius: 17px;
+        padding: 19px;
+        resize: vertical;
+        font-size: 16px;
+        min-height: 177px;
+        margin-top: 24px;
+      }
+      .primary {
+        background: var(--blue);
+        color: white;
+        border-radius: 12px;
+        padding: 13px;
+        width: 100%;
+        margin: 9px 0 21px;
+        font-weight: 650;
+      }
+      .primary:hover {
+        background: #133cbf;
+        text-decoration: none;
+      }
+      #output {
+        background: white;
+        border: 1px solid var(--line);
+        border-radius: 25px;
+        padding: 25px 28px;
+        box-shadow: 0 15px 50px #29477d08;
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+      article,
+      .ex {
+        border-top: 1px solid var(--line);
+        padding: 20px 0;
+        margin-top: 8px;
+      }
+      .ex {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        text-align: left;
+        color: var(--ink);
+        font-weight: 500;
+        gap: 20px;
+      }
+      .ex span {
+        color: var(--blue);
+      }
+      .tag {
+        color: var(--blue);
+        font-size: 13px;
+        font-weight: 600;
+      }
+      .card {
+        padding: 12px 16px;
+        margin-top: 12px;
+        background: #f4f7ff;
+        border-radius: 12px;
+      }
+      nav {
+        flex-wrap: wrap;
+        gap: 4px 17px;
+        font-size: 14px;
+        margin-top: 4px;
+      }
+      #error {
+        color: #a23a17;
+      }
+      #home {
+        color: var(--ink);
+      }
+      .demo {
+        display: block;
+        margin: 4px auto;
+        font-size: 14px;
+      }
+      .optional {
+        color: var(--muted);
+        font-size: 12px;
+        margin-top: 28px;
+      }
+      .stamp {
+        font-size: 12px;
+        color: var(--muted);
+        margin: 3px 0;
+      }
+      @media (max-width: 760px) {
+        main {
+          padding: 0 19px 46px;
+        }
+        header {
+          margin-bottom: 29px;
+          padding: 14px 0;
+        }
+        section {
+          display: block;
+        }
+        h1 {
+          font-size: 29px;
+        }
+        textarea {
+          min-height: 118px;
+          margin-top: 12px;
+        }
+        #output {
+          padding: 18px;
+          margin-top: 22px;
+        }
+        small {
+          font-size: 12px;
+        }
+        .optional {
+          margin: 10px 0 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <button class="brand" id="home">
+          <svg viewBox="0 0 36 36">
+            <rect width="36" height="36" rx="10" fill="#204ae0" />
+            <circle
+              cx="16"
+              cy="16"
+              r="9.5"
+              fill="none"
+              stroke="white"
+              stroke-width="3"
+            />
+            <path
+              d="m23 23 6 6"
+              stroke="white"
+              stroke-width="3.5"
+              stroke-linecap="round"
+            />
+            <path d="M13 6h6v12l-3-2-3 2z" fill="#ff7857" /></svg
+          >找一切</button
+        ><button id="shelf"></button>
+      </header>
+      <section>
+        <div>
+          <h1>想找哪本书？</h1>
+          <p class="note">查版本、核对书号，或者找一张书单。</p>
+          <form>
+            <textarea
+              aria-label="书名或书单"
+              maxlength="1800"
+              placeholder="试试输入《暗时间》&#10;或者每行贴一本"
+            ></textarea>
+            <div class="space">
+              <small>每次最多 10 本</small
+              ><button id="clear" type="button">清空</button>
+            </div>
+            <p id="error" role="alert"></p>
+            <button class="primary">找书　→</button>
+          </form>
+          <button class="demo" id="multi">试查三本示例书</button>
+          <p class="optional">
+            本地测试版 · 默认查询本机书目。联网核查会向 Wikidata
+            提交这一行书名，或访问作者官网。清单和上次查询保存在当前浏览器。
+          </p>
+        </div>
+        <div id="output" aria-live="polite"></div>
+      </section>
+    </main>
+    <script src="/flow.js"></script>
+    <script>
+      const $ = (q) => document.querySelector(q),
+        out = $("#output"),
+        input = $("textarea");
+      const esc = (str) =>
+        String(str || "").replace(
+          /[&<>"']/g,
+          (x) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[x],
+        );
+      let snapshot,
+        showShelf = false;
+      const f = makeFlow(
+        async (q, online) => {
+          const res = await fetch("/lookup", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ q, online }),
+            signal: AbortSignal.timeout(18000),
+          });
+          if (!res.ok) throw Error();
+          return res.json();
+        },
+        (data) => {
+          snapshot = data;
+          render();
+        },
+        {
+          get: (k) => JSON.parse(localStorage.getItem("find." + k) || "null"),
+          set: (k, v) => localStorage.setItem("find." + k, JSON.stringify(v)),
+        },
+      );
+      function btn(action, i, text, j = 0) {
+        return (
+          '<button data-action="' +
+          action +
+          '" data-row="' +
+          i +
+          '" data-item="' +
+          j +
+          '">' +
+          text +
+          "</button>"
+        );
+      }
+      function card(t, action) {
+        const link =
+          t.ref && t.ref.startsWith("https://")
+            ? '<a href="' +
+              esc(t.ref) +
+              '" target="_blank" rel="noopener noreferrer">' +
+              (t.checked ? "查看官网" : "核对来源") +
+              " ↗</a>"
+            : "";
+        return (
+          '<div class="card"><b>' +
+          esc(t.title) +
+          '</b><p class="note">' +
+          esc(t.note) +
+          '</p><p class="stamp">' +
+          esc(t.source) +
+          (t.isbn ? " · ISBN " + esc(t.isbn) : "") +
+          (t.checked
+            ? " · 核验于 " + new Date(t.checked * 1000).toLocaleDateString()
+            : "") +
+          "</p><nav>" +
+          action +
+          link +
+          "</nav></div>"
+        );
+      }
+      function render() {
+        const { rows, saved, finished } = snapshot;
+        $("#shelf").innerText = showShelf
+          ? "返回找书"
+          : "我的清单 · " + saved.length;
+        if (showShelf) {
+          out.innerHTML =
+            "<h2>我的清单</h2>" +
+            (saved
+              .map(
+                (s, i) =>
+                  '<article><span class="tag">' +
+                  esc(s.label) +
+                  " · 保存时</span>" +
+                  card(s.item, btn("drop", i, "移除")) +
+                  "</article>",
+              )
+              .join("") || '<p class="note">选好版本后，点「存到清单」。</p>');
+          return;
+        }
+        if (!rows.length) {
+          out.innerHTML =
+            '<h2>试试不同的找法</h2><p class="note">选择一个例子，查看书目、版本和阅读来源。</p>' +
+            examples
+              .map(
+                (s, i) =>
+                  '<button class="ex" data-action="example" data-row="' +
+                  i +
+                  '">' +
+                  (i === 0 ? "暗时间、真需求 PDF、动手学深度学习" : esc(s)) +
+                  "<span>↗</span></button>",
+              )
+              .join("");
+          return;
+        }
+        out.innerHTML =
+          '<div class="space"><h2>查找结果</h2><small>已处理 ' +
+          finished +
+          " / " +
+          rows.length +
+          " 本</small></div>" +
+          rows
+            .map(
+              (r, i) =>
+                '<article><div class="space"><span class="tag">' +
+                esc(r.label) +
+                "</span><small>第 " +
+                (i + 1) +
+                " 本</small></div><h3>" +
+                esc(r.q) +
+                '</h3><p class="note">' +
+                esc(r.message) +
+                "</p>" +
+                r.items
+                  .map((t, j) =>
+                    card(
+                      t,
+                      r.state === "choose"
+                        ? btn("select", i, "选此版本", j)
+                        : btn(
+                            "save",
+                            i,
+                            t.saved ? "已保存 · 移除" : "存到清单",
+                            j,
+                          ),
+                    ),
+                  )
+                  .join("") +
+                "<nav>" +
+                (r.options ? btn("reset", i, "重选版本") : "") +
+                (r.canCheck ? btn("retry", i, "重新核查") : "") +
+                "</nav></article>",
+            )
+            .join("");
+      }
+      async function go() {
+        showShelf = false;
+        $("#error").textContent = "";
+        try {
+          await f.search(input.value);
+          if (innerWidth <= 760) out.scrollIntoView({ block: "start" });
+        } catch (e) {
+          $("#error").textContent = e.message;
+        }
+      }
+      function example(i) {
+        input.value = examples[i];
+        go();
+      }
+      $("form").onsubmit = (e) => {
+        e.preventDefault();
+        go();
+      };
+      $("#clear").onclick = () => {
+        showShelf = false;
+        input.value = "";
+        $("#error").textContent = "";
+        f.clear();
+        input.focus();
+      };
+      $("#multi").onclick = () => example(0);
+      $("#shelf").onclick = () => {
+        showShelf = !showShelf;
+        render();
+        if (innerWidth <= 760) out.scrollIntoView();
+      };
+      $("#home").onclick = () => {
+        showShelf = false;
+        render();
+        input.focus();
+      };
+      out.onclick = (e) => {
+        const b = e.target.closest("button");
+        if (!b) return;
+        const { action, row, item } = b.dataset;
+        if (action === "example") example(+row);
+        else if (["save", "drop", "select", "reset", "retry"].includes(action))
+          f[action](+row, +item);
+      };
+      f.resume();
+      input.value = snapshot.rows.map((a) => a.q).join("\n");
+    </script>
+  </body>
+</html>

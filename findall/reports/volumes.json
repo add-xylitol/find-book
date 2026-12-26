@@ -1,0 +1,29 @@
+[
+  {
+    "author": "J.K.罗琳",
+    "credits": ["J.K. Rowling", "Rowling J.K.", "J.K.羅琳", "罗琳", "羅琳"],
+    "zh": {
+      "series": "哈利·波特",
+      "names": ["哈利·波特与魔法石","哈利·波特与密室","哈利·波特与阿兹卡班的囚徒","哈利·波特与火焰杯","哈利·波特与凤凰社","哈利·波特与混血王子","哈利·波特与死亡圣器"]
+    },
+    "en": {
+      "series": "Harry Potter",
+      "names": ["Harry Potter and the Philosopher's Stone","Harry Potter and the Chamber of Secrets","Harry Potter and the Prisoner of Azkaban","Harry Potter and the Goblet of Fire","Harry Potter and the Order of the Phoenix","Harry Potter and the Half-Blood Prince","Harry Potter and the Deathly Hallows"]
+    }
+  },
+  {
+    "author": "J.R.R.托尔金",
+    "credits": ["J.R.R. Tolkien", "Tolkien J.R.R.", "托尔金", "托爾金"],
+    "zh": {
+      "series": "魔戒",
+      "aliases": ["指环王","指環王"],
+      "names": ["魔戒：魔戒再现","魔戒：双塔奇兵","魔戒：王者无敌"],
+      "other_titles": {"2": ["魔戒：双塔殊途"], "3": ["魔戒：王者归来"]}
+    },
+    "en": {
+      "series": "The Lord of the Rings",
+      "aliases": ["Lord of the Rings"],
+      "names": ["The Fellowship of the Ring","The Two Towers","The Return of the King"]
+    }
+  }
+]

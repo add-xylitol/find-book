@@ -1,0 +1,728 @@
+[
+ {
+  "case": "Q01",
+  "query": "搞定",
+  "ts": 1797247328,
+  "hits": [],
+  "result": "empty",
+  "ms": 1037
+ },
+ {
+  "case": "Q02",
+  "query": "子弹笔记",
+  "ts": 1797247330,
+  "hits": [],
+  "result": "empty",
+  "ms": 789
+ },
+ {
+  "case": "Q03",
+  "query": "清单革命",
+  "ts": 1797247332,
+  "hits": [
+   {
+    "title": "清单革命",
+    "note": "2009年书籍",
+    "ref": "https://www.wikidata.org/wiki/Q16829327",
+    "source": "Wikidata",
+    "id": "Q16829327",
+    "aliases": [
+     "清单革命"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 795
+ },
+ {
+  "case": "Q04",
+  "query": "深度工作",
+  "ts": 1797247334,
+  "hits": [],
+  "result": "empty",
+  "ms": 2035
+ },
+ {
+  "case": "Q05",
+  "query": "掌控习惯",
+  "ts": 1797247337,
+  "hits": [],
+  "result": "empty",
+  "ms": 781
+ },
+ {
+  "case": "Q06",
+  "query": "超级智能",
+  "ts": 1797247339,
+  "hits": [
+   {
+    "title": "超级智能",
+    "note": "尼克·波斯托姆2014年著作",
+    "ref": "https://www.wikidata.org/wiki/Q18386449",
+    "source": "Wikidata",
+    "id": "Q18386449",
+    "aliases": [
+     "超级智能"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 824
+ },
+ {
+  "case": "Q07",
+  "query": "AI 3.0",
+  "ts": 1797247341,
+  "hits": [],
+  "result": "empty",
+  "ms": 1116
+ },
+ {
+  "case": "Q08",
+  "query": "人机对齐",
+  "ts": 1797247344,
+  "hits": [],
+  "result": "empty",
+  "ms": 943
+ },
+ {
+  "case": "Q09",
+  "query": "智能简史",
+  "ts": 1797247346,
+  "hits": [],
+  "result": "empty",
+  "ms": 854
+ },
+ {
+  "case": "Q10",
+  "query": "千脑智能",
+  "ts": 1797247348,
+  "hits": [],
+  "result": "empty",
+  "ms": 1126
+ },
+ {
+  "case": "Q11",
+  "query": "为什么伟大不能被计划",
+  "ts": 1797247473,
+  "hits": [],
+  "result": "empty",
+  "ms": 1242
+ },
+ {
+  "case": "Q12",
+  "query": "克拉拉与太阳",
+  "ts": 1797247481,
+  "hits": [
+   {
+    "title": "克拉拉与太阳",
+    "note": "2021 novel by Kazuo Ishiguro",
+    "ref": "https://www.wikidata.org/wiki/Q105704813",
+    "source": "Wikidata",
+    "id": "Q105704813",
+    "aliases": [
+     "克拉拉与太阳"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 795
+ },
+ {
+  "case": "Q13",
+  "query": "盲视",
+  "ts": 1797247489,
+  "hits": [
+   {
+    "title": "盲视",
+    "note": "hard science fiction novel by Peter Watts",
+    "ref": "https://www.wikidata.org/wiki/Q2511421",
+    "source": "Wikidata",
+    "id": "Q2511421",
+    "aliases": [
+     "盲视"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 756
+ },
+ {
+  "case": "Q14",
+  "query": "海伯利安",
+  "ts": 1797247497,
+  "hits": [
+   {
+    "title": "海伯利安",
+    "note": "丹·西蒙斯的科幻小说",
+    "ref": "https://www.wikidata.org/wiki/Q1798059",
+    "source": "Wikidata",
+    "id": "Q1798059",
+    "aliases": [
+     "海伯利安"
+    ]
+   },
+   {
+    "title": "海伯利安的陨落",
+    "note": "丹·西蒙斯的科幻小说",
+    "ref": "https://www.wikidata.org/wiki/Q2362526",
+    "source": "Wikidata",
+    "id": "Q2362526",
+    "aliases": [
+     "海伯利安的陨落"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 1491
+ },
+ {
+  "case": "Q15",
+  "query": "彩虹尽头",
+  "ts": 1797247505,
+  "hits": [],
+  "result": "empty",
+  "ms": 1328
+ },
+ {
+  "case": "Q16",
+  "query": "人类灭绝",
+  "ts": 1797247514,
+  "hits": [
+   {
+    "title": "人类灭绝之后的动物",
+    "note": "1981 speculative evolution book by Dougal Dixon",
+    "ref": "https://www.wikidata.org/wiki/Q3239147",
+    "source": "Wikidata",
+    "id": "Q3239147",
+    "aliases": [
+     "人类灭绝之后的动物"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 826
+ },
+ {
+  "case": "Q17",
+  "query": "其主之声",
+  "ts": 1797247522,
+  "hits": [],
+  "result": "empty",
+  "ms": 2292
+ },
+ {
+  "case": "Q18",
+  "query": "荒潮",
+  "ts": 1797247531,
+  "hits": [],
+  "result": "empty",
+  "ms": 799
+ },
+ {
+  "case": "Q19",
+  "query": "AI帝国",
+  "ts": 1797247539,
+  "hits": [],
+  "result": "empty",
+  "ms": 834
+ },
+ {
+  "case": "Q20",
+  "query": "我看见的世界",
+  "ts": 1797247547,
+  "hits": [],
+  "result": "empty",
+  "ms": 915
+ },
+ {
+  "case": "Q21",
+  "query": "深度学习革命",
+  "ts": 1797247555,
+  "hits": [],
+  "result": "empty",
+  "ms": 2899
+ },
+ {
+  "case": "Q22",
+  "query": "AI 2041",
+  "ts": 1797247564,
+  "hits": [
+   {
+    "title": "AI 2041",
+    "note": "2021 book by Kai-Fu Lee and Chen Qiufan",
+    "ref": "https://www.wikidata.org/wiki/Q108897960",
+    "source": "Wikidata",
+    "id": "Q108897960",
+    "aliases": [
+     "AI 2041"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 860
+ },
+ {
+  "case": "Q23",
+  "query": "经济学原理",
+  "ts": 1797247572,
+  "hits": [
+   {
+    "title": "經濟學原理",
+    "note": "1890年书籍",
+    "ref": "https://www.wikidata.org/wiki/Q7245181",
+    "source": "Wikidata",
+    "id": "Q7245181",
+    "aliases": [
+     "经济学原理"
+    ]
+   },
+   {
+    "title": "经济学原理",
+    "note": "economics book",
+    "ref": "https://www.wikidata.org/wiki/Q12746768",
+    "source": "Wikidata",
+    "id": "Q12746768",
+    "aliases": [
+     "经济学原理"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 1061
+ },
+ {
+  "case": "Q24",
+  "query": "经济学通识",
+  "ts": 1797247580,
+  "hits": [],
+  "result": "empty",
+  "ms": 1477
+ },
+ {
+  "case": "Q25",
+  "query": "货币金融学",
+  "ts": 1797247589,
+  "hits": [],
+  "result": "empty",
+  "ms": 979
+ },
+ {
+  "case": "Q26",
+  "query": "置身事内",
+  "ts": 1797247597,
+  "hits": [
+   {
+    "title": "置身事内：中国政府与经济发展",
+    "note": "中国书籍",
+    "ref": "https://www.wikidata.org/wiki/Q114154910",
+    "source": "Wikidata",
+    "id": "Q114154910",
+    "aliases": [
+     "置身事内：中国政府与经济发展"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 1555
+ },
+ {
+  "case": "Q27",
+  "query": "大国大城",
+  "ts": 1797247605,
+  "hits": [],
+  "result": "empty",
+  "ms": 2397
+ },
+ {
+  "case": "Q28",
+  "query": "结构性改革",
+  "ts": 1797247615,
+  "hits": [],
+  "result": "empty",
+  "ms": 983
+ },
+ {
+  "case": "Q29",
+  "query": "逃不开的经济周期",
+  "ts": 1797247623,
+  "hits": [],
+  "result": "empty",
+  "ms": 2262
+ },
+ {
+  "case": "Q30",
+  "query": "周期",
+  "ts": 1797247632,
+  "hits": [],
+  "result": "empty",
+  "ms": 923
+ },
+ {
+  "case": "Q31",
+  "query": "投资最重要的事",
+  "ts": 1797247640,
+  "hits": [],
+  "result": "empty",
+  "ms": 943
+ },
+ {
+  "case": "Q32",
+  "query": "债务危机",
+  "ts": 1797247648,
+  "hits": [],
+  "result": "empty",
+  "ms": 959
+ },
+ {
+  "case": "Q33",
+  "query": "大空头",
+  "ts": 1797247656,
+  "hits": [],
+  "result": "empty",
+  "ms": 930
+ },
+ {
+  "case": "Q34",
+  "query": "千年金融史",
+  "ts": 1797247664,
+  "hits": [],
+  "result": "empty",
+  "ms": 941
+ },
+ {
+  "case": "Q35",
+  "query": "这次不一样",
+  "ts": 1797247672,
+  "hits": [],
+  "result": "empty",
+  "ms": 1134
+ },
+ {
+  "case": "Q36",
+  "query": "非理性繁荣",
+  "ts": 1797247680,
+  "hits": [],
+  "result": "empty",
+  "ms": 1742
+ },
+ {
+  "case": "Q37",
+  "query": "Being Human in the Age of Artificial Intelligence",
+  "ts": 1797247689,
+  "hits": [],
+  "result": "empty",
+  "ms": 849
+ },
+ {
+  "case": "Q38",
+  "query": "Artificial Intelligence: A Guide for Thinking Humans",
+  "ts": 1797247697,
+  "hits": [],
+  "result": "empty",
+  "ms": 858
+ },
+ {
+  "case": "Q39",
+  "query": "The Alignment Problem",
+  "ts": 1797247704,
+  "hits": [
+   {
+    "title": "The Alignment Problem",
+    "note": "2020 book by Brian Christian about artificial intelligence",
+    "ref": "https://www.wikidata.org/wiki/Q109975555",
+    "source": "Wikidata",
+    "id": "Q109975555",
+    "aliases": [
+     "The Alignment Problem"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 855
+ },
+ {
+  "case": "Q40",
+  "query": "A Brief History of Intelligence",
+  "ts": 1797247712,
+  "hits": [],
+  "result": "empty",
+  "ms": 2166
+ },
+ {
+  "case": "Q41",
+  "query": "A Thousand Brains",
+  "ts": 1797247721,
+  "hits": [],
+  "result": "empty",
+  "ms": 1246
+ },
+ {
+  "case": "Q42",
+  "query": "Why Greatness Cannot Be Planned",
+  "ts": 1797247730,
+  "hits": [
+   {
+    "title": "Why Greatness Cannot Be Planned",
+    "note": "2015 book",
+    "ref": "https://www.wikidata.org/wiki/Q107459482",
+    "source": "Wikidata",
+    "id": "Q107459482",
+    "aliases": [
+     "Why Greatness Cannot Be Planned"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 2406
+ },
+ {
+  "case": "Q43",
+  "query": "Klara and the Sun",
+  "ts": 1797247739,
+  "hits": [
+   {
+    "title": "Klara and the Sun",
+    "note": "2021 novel by Kazuo Ishiguro",
+    "ref": "https://www.wikidata.org/wiki/Q105704813",
+    "source": "Wikidata",
+    "id": "Q105704813",
+    "aliases": [
+     "Klara and the Sun"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 1114
+ },
+ {
+  "case": "Q44",
+  "query": "Blindsight",
+  "ts": 1797247747,
+  "hits": [
+   {
+    "title": "Blindsight",
+    "note": "hard science fiction novel by Peter Watts",
+    "ref": "https://www.wikidata.org/wiki/Q2511421",
+    "source": "Wikidata",
+    "id": "Q2511421",
+    "aliases": [
+     "Blindsight"
+    ]
+   },
+   {
+    "title": "Blindsight",
+    "note": "novel by Robin Cook",
+    "ref": "https://www.wikidata.org/wiki/Q743070",
+    "source": "Wikidata",
+    "id": "Q743070",
+    "aliases": [
+     "Blindsight"
+    ]
+   },
+   {
+    "title": "Blindsight",
+    "note": "novel by Michael Stewart",
+    "ref": "https://www.wikidata.org/wiki/Q140214918",
+    "source": "Wikidata",
+    "id": "Q140214918",
+    "aliases": [
+     "Blindsight"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 713
+ },
+ {
+  "case": "Q45",
+  "query": "Hyperion",
+  "ts": 1797247755,
+  "hits": [
+   {
+    "title": "Hyperion",
+    "note": "1989 novel by Dan Simmons",
+    "ref": "https://www.wikidata.org/wiki/Q1798059",
+    "source": "Wikidata",
+    "id": "Q1798059",
+    "aliases": [
+     "Hyperion"
+    ]
+   },
+   {
+    "title": "Hyperion",
+    "note": "1996 Czech book edition",
+    "ref": "https://www.wikidata.org/wiki/Q110797048",
+    "source": "Wikidata",
+    "id": "Q110797048",
+    "aliases": [
+     "Hyperion"
+    ]
+   },
+   {
+    "title": "Hyperion",
+    "note": "1998 Czech book edition",
+    "ref": "https://www.wikidata.org/wiki/Q110797142",
+    "source": "Wikidata",
+    "id": "Q110797142",
+    "aliases": [
+     "Hyperion"
+    ]
+   },
+   {
+    "title": "Hyperion",
+    "note": "2017 Czech book edition",
+    "ref": "https://www.wikidata.org/wiki/Q110797295",
+    "source": "Wikidata",
+    "id": "Q110797295",
+    "aliases": [
+     "Hyperion"
+    ]
+   },
+   {
+    "title": "Hachette Books",
+    "note": "American book imprint",
+    "ref": "https://www.wikidata.org/wiki/Q55233",
+    "source": "Wikidata",
+    "id": "Q55233",
+    "aliases": [
+     "Hyperion Books"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 831
+ },
+ {
+  "case": "Q46",
+  "query": "Rainbows End",
+  "ts": 1797247763,
+  "hits": [
+   {
+    "title": "Rainbows End",
+    "note": "2006 novel by Vernor Vinge",
+    "ref": "https://www.wikidata.org/wiki/Q471679",
+    "source": "Wikidata",
+    "id": "Q471679",
+    "aliases": [
+     "Rainbows End"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 2020
+ },
+ {
+  "case": "Q47",
+  "query": "His Master's Voice",
+  "ts": 1797247772,
+  "hits": [
+   {
+    "title": "His Master's Voice",
+    "note": "short story by Hannu Rajaniemi",
+    "ref": "https://www.wikidata.org/wiki/Q95183481",
+    "source": "Wikidata",
+    "id": "Q95183481",
+    "aliases": [
+     "His Master's Voice"
+    ]
+   },
+   {
+    "title": "His Master's Voice",
+    "note": "1968 novel by Stanisław Lem",
+    "ref": "https://www.wikidata.org/wiki/Q650297",
+    "source": "Wikidata",
+    "id": "Q650297",
+    "aliases": [
+     "His Master's Voice"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 887
+ },
+ {
+  "case": "Q48",
+  "query": "Waste Tide",
+  "ts": 1797247780,
+  "hits": [
+   {
+    "title": "Waste Tide",
+    "note": "2013 novel by Chen Qiufan",
+    "ref": "https://www.wikidata.org/wiki/Q39059524",
+    "source": "Wikidata",
+    "id": "Q39059524",
+    "aliases": [
+     "Waste Tide"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 1056
+ },
+ {
+  "case": "Q49",
+  "query": "Empire of AI",
+  "ts": 1797247788,
+  "hits": [
+   {
+    "title": "Empire of AI",
+    "note": "2025 book documenting OpenAI's origins",
+    "ref": "https://www.wikidata.org/wiki/Q134722215",
+    "source": "Wikidata",
+    "id": "Q134722215",
+    "aliases": [
+     "Empire of AI"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 850
+ },
+ {
+  "case": "Q50",
+  "query": "The Worlds I See",
+  "ts": 1797247796,
+  "hits": [
+   {
+    "title": "The Worlds I See",
+    "note": "2023 memoir by Fei-Fei Li",
+    "ref": "https://www.wikidata.org/wiki/Q124325461",
+    "source": "Wikidata",
+    "id": "Q124325461",
+    "aliases": [
+     "The Worlds I See"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 856
+ },
+ {
+  "case": "Q51",
+  "query": "Genius Makers",
+  "ts": 1797247804,
+  "hits": [],
+  "result": "empty",
+  "ms": 859
+ },
+ {
+  "case": "Q52",
+  "query": "AI 2041",
+  "ts": 1797247811,
+  "hits": [
+   {
+    "title": "AI 2041",
+    "note": "2021 book by Kai-Fu Lee and Chen Qiufan",
+    "ref": "https://www.wikidata.org/wiki/Q108897960",
+    "source": "Wikidata",
+    "id": "Q108897960",
+    "aliases": [
+     "AI 2041"
+    ]
+   }
+  ],
+  "result": "candidate",
+  "ms": 859
+ }
+]

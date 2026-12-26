@@ -1,0 +1,248 @@
+[
+  {
+    "number": 11,
+    "title": "Alice's Adventures in Wonderland",
+    "author": "Carroll, Lewis, 1832-1898",
+    "lang": "en",
+    "names": [
+      "Alice's Adventures in Wonderland",
+      "爱丽丝梦游仙境"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/11",
+    "sha256": "a3a27f8edbf7fcd9b8ba8435494440e24952deaa3e2f2d65192d4cb7ca403754"
+  },
+  {
+    "number": 1260,
+    "title": "Jane Eyre: An Autobiography",
+    "author": "Brontë, Charlotte, 1816-1855; Townsend, F. H. (Frederick Henry), 1868-1920 [Illustrator]",
+    "lang": "en",
+    "names": [
+      "Jane Eyre: An Autobiography",
+      "简爱",
+      "Jane Eyre"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/1260",
+    "sha256": "693618b2da336410626b96d793af9988215d39a8e5f192e3e7800c5f927d6c43"
+  },
+  {
+    "number": 1342,
+    "title": "Pride and Prejudice",
+    "author": "Austen, Jane, 1775-1817",
+    "lang": "en",
+    "names": [
+      "Pride and Prejudice",
+      "傲慢与偏见"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/1342",
+    "sha256": "81300b79e8a8d65ac530a97578417d06137e3bbc90622a10a65e5036183d2500"
+  },
+  {
+    "number": 1400,
+    "title": "Great Expectations",
+    "author": "Dickens, Charles, 1812-1870",
+    "lang": "en",
+    "names": [
+      "Great Expectations",
+      "远大前程"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/1400",
+    "sha256": "48dd8f292e68ff2856675a60b48bcd80b1ebe6ed58ac3e6f91a2bb2400f1e345"
+  },
+  {
+    "number": 1661,
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Doyle, Arthur Conan, 1859-1930",
+    "lang": "en",
+    "names": [
+      "The Adventures of Sherlock Holmes",
+      "福尔摩斯历险记"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/1661",
+    "sha256": "b9c105a5c0cf9fcb37c7d0211658851ed56074519c9455d15e20f04c0c5a3174"
+  },
+  {
+    "number": 174,
+    "title": "The Picture of Dorian Gray",
+    "author": "Wilde, Oscar, 1854-1900",
+    "lang": "en",
+    "names": [
+      "The Picture of Dorian Gray",
+      "道林格雷的画像"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/174",
+    "sha256": "7782dd93e6a457979ef451735c9fe4bd666968c314859d545f0d27a8c9b86aa2"
+  },
+  {
+    "number": 23839,
+    "title": "论语",
+    "author": "孔子及其弟子",
+    "lang": "zh",
+    "names": [
+      "论语",
+      "論語"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/23839",
+    "sha256": "c466735d533e561510cde7ff0ee89122e39d1b79eab6f6e573c48fe1dfb7257d"
+  },
+  {
+    "number": 23863,
+    "title": "水浒传",
+    "author": "施耐庵",
+    "lang": "zh",
+    "names": [
+      "水浒传",
+      "水滸傳"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/23863",
+    "sha256": "0359f6c063510047610b1e1e35ac94adc703591f7b10a451742056b1004465b9"
+  },
+  {
+    "number": 23950,
+    "title": "三国演义",
+    "author": "罗贯中",
+    "lang": "zh",
+    "names": [
+      "三国演义",
+      "三國志演義",
+      "三国志演义",
+      "三國演義"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/23950",
+    "sha256": "c8ca016d417dbd9540ed854ed02c97cf3d7aca13dd88b7e08555ffd2c0e5e2c3"
+  },
+  {
+    "number": 23962,
+    "title": "西游记",
+    "author": "吴承恩",
+    "lang": "zh",
+    "names": [
+      "西游记",
+      "西遊記"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/23962",
+    "sha256": "04795538e4c2fe40779387952d1addf65a089dcc9b4baf80bbb698a3f20de406"
+  },
+  {
+    "number": 24264,
+    "title": "红楼梦",
+    "author": "曹雪芹",
+    "lang": "zh",
+    "names": [
+      "红楼梦",
+      "紅樓夢"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/24264",
+    "sha256": "824b0baead58b4bb1c9f6cd365d8323e4799065f4864170db964b1dfa981f557"
+  },
+  {
+    "number": 25297,
+    "title": "狂人日记",
+    "author": "鲁迅",
+    "lang": "zh",
+    "names": [
+      "狂人日记",
+      "狂人日記"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/25297",
+    "sha256": "fea89cae4009a8af747d24c33334166ed358872c65cbff1e631fb5df1a8fae82"
+  },
+  {
+    "number": 2701,
+    "title": "Moby Dick; Or, The Whale",
+    "author": "Melville, Herman, 1819-1891",
+    "lang": "en",
+    "names": [
+      "Moby Dick; Or, The Whale",
+      "白鲸",
+      "Moby Dick"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/2701",
+    "sha256": "f12eb530502755ef2b8f535e2ecef3e95802eab584e60ac7992ccf856256fdbe"
+  },
+  {
+    "number": 27166,
+    "title": "呐喊",
+    "author": "鲁迅",
+    "lang": "zh",
+    "names": [
+      "呐喊",
+      "吶喊"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/27166",
+    "sha256": "bd2f29e634f1a22c873654ddd239f8e761fbed777fdd96e9595d70aaafc66e50"
+  },
+  {
+    "number": 345,
+    "title": "Dracula",
+    "author": "Stoker, Bram, 1847-1912",
+    "lang": "en",
+    "names": [
+      "Dracula",
+      "德古拉"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/345",
+    "sha256": "8cf05c0f0ac5b282d84f2fb36dbccd744bdb5bce7b5612438a63b43cbe27b472"
+  },
+  {
+    "number": 64317,
+    "title": "The Great Gatsby",
+    "author": "Fitzgerald, F. Scott (Francis Scott), 1896-1940",
+    "lang": "en",
+    "names": [
+      "The Great Gatsby",
+      "了不起的盖茨比"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/64317",
+    "sha256": "4a1d4acb31593be9582b392572b08f7aa9f5ee0587ad50b2a0adbcc3712a951a"
+  },
+  {
+    "number": 7337,
+    "title": "道德经",
+    "author": "老子",
+    "lang": "zh",
+    "names": [
+      "道德经",
+      "道德經"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/7337",
+    "sha256": "a6a4ee1f283d0fdc0c49d8421b65078eba5d3511a3ef560daae4006317e95c41"
+  },
+  {
+    "number": 74,
+    "title": "The Adventures of Tom Sawyer, Complete",
+    "author": "Twain, Mark, 1835-1910",
+    "lang": "en",
+    "names": [
+      "The Adventures of Tom Sawyer, Complete",
+      "汤姆索亚历险记",
+      "The Adventures of Tom Sawyer"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/74",
+    "sha256": "fe74f3e43a7c0a0d0189b40ce966ce73795559b63076ccc0ea2e8ba2b9a9b213"
+  },
+  {
+    "number": 84,
+    "title": "Frankenstein; or, The modern Prometheus",
+    "author": "Shelley, Mary Wollstonecraft, 1797-1851",
+    "lang": "en",
+    "names": [
+      "Frankenstein; or, The modern Prometheus",
+      "弗兰肯斯坦",
+      "Frankenstein"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/84",
+    "sha256": "06c37d2c52d208d3d81eb12c3b10b5edbd7728b73554325ddceadbe2fb427e77"
+  },
+  {
+    "number": 98,
+    "title": "A Tale of Two Cities",
+    "author": "Dickens, Charles, 1812-1870",
+    "lang": "en",
+    "names": [
+      "A Tale of Two Cities",
+      "双城记"
+    ],
+    "ref": "https://www.gutenberg.org/ebooks/98",
+    "sha256": "e3dfeb67feb904ac0f73a35204a175c58248422c2be8556802cb8820d958d67c"
+  }
+]

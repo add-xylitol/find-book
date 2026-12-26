@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="zh-CN" data-scope="private">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="findall-version" content="20261224.1" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>找一切 · 找书</title>
+    <meta name="description" content="用书名、作者、ISBN 或记得的一段情节找书，选择版本并下载 PDF 或 EPUB。">
+    <style>
+      :root{
+        --paper:#f8f7f1;--ink:#1a302e;--pine:#1c5147;--deep:#123e36;
+        --muted:#606e68;--line:#d7dbd1;--accent:#a24631;--white:#fffefa;
+        --song:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",STSong,"SimSun",serif;
+      }
+      *{box-sizing:border-box}
+      body{margin:0;font:15px/1.66 "PingFang SC","Microsoft Yahei",system-ui,sans-serif;background:var(--paper);color:var(--ink);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+      main{max-width:1256px;padding:0 54px 72px;margin:auto}
+      button,a,textarea{color:inherit;font:inherit}
+      button,a{border:0;background:none;cursor:pointer;text-decoration:none;transition:color .18s ease,background .2s ease,transform .2s ease,box-shadow .2s ease;touch-action:manipulation}
+      button{padding:0}
+      button:active,a:active{transform:translateY(1px)}
+      button:disabled{cursor:default;color:#969d93}
+      :focus-visible{outline:2px solid #aa4d30;outline-offset:5px}
+      button svg:not(.jacket svg){width:20px;height:20px;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65;fill:none}
+      h1,h2,h3,p{margin:0}
+      h1,h2,h3,.ready>b,.empty b{font-family:var(--song);font-weight:700;text-wrap:balance}
+      h2{font-size:25px;line-height:1.4;letter-spacing:.025em}
+      h3{font-size:24px;line-height:1.35;margin:7px 0}
+      small,.stamp,.optional{font-size:13px;color:var(--muted)}
+      .space,.showcase,header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+      header{height:88px;border-bottom:1px solid var(--line)}
+      .brand,#shelf,.demo,.primary,.formtop label,.filegrid strong{display:inline-flex;align-items:center;justify-content:center;gap:9px}
+      .brand{font-size:23px;letter-spacing:.05em;font-weight:700;color:#143f36}
+      header .brand svg:not(.jacket svg){width:37px;height:37px;stroke:none}
+      .channel{border-left:1px solid #c8cfc4;padding-left:18px;line-height:1.3;letter-spacing:.08em;font-size:13px;color:var(--muted)}
+      #shelf{margin-left:auto;min-height:42px;color:var(--pine);font-size:14px;font-weight:550;gap:7px}
+      #shelf[aria-pressed=true] svg{fill:#d3e5db}
+      .hero{min-height:clamp(230px,21vw,270px);display:flex;flex-direction:column;justify-content:center;position:relative;isolation:isolate;padding:14px 0 25px}
+      #landscape{position:absolute;pointer-events:none;z-index:-1;right:max(-4%,-35px);top:50%;transform:translateY(-50%);width:83%;height:auto;mask-image:linear-gradient(90deg,transparent 12%,#0003 30%,#000 54%,#000 91%,transparent 100%);opacity:.95}
+      h1{font-size:clamp(44px,4.25vw,63px);line-height:1.25;letter-spacing:.022em}
+      .hero p{color:#51615b;font-size:16px;line-height:1.9;margin-top:17px;max-width:51%;text-wrap:pretty}
+      section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(42px,6vw,88px);align-items:start}
+      .search{min-width:0}
+      form{padding:24px 27px 26px;border-radius:17px;background:var(--white);border:1px solid #d4dbce;box-shadow:0 15px 36px -20px #233b2e25,0 3px 9px #233b2e05;transition:border-color .25s,box-shadow .25s}
+      form:focus-within{border-color:#719086;box-shadow:0 14px 35px -19px #233b2e28,0 0 0 3px #2362510a}
+      .formtop{min-height:30px}
+      .formtop label{font-size:17px;font-weight:600;color:var(--pine)}
+      .formtop svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;stroke-linecap:round;fill:none}
+      #clear,.demo,.ex,article nav button{min-height:36px;color:var(--muted);font-size:14px}
+      #clear:disabled{color:#858d84}
+      textarea{display:block;width:100%;height:142px;padding:13px 0 10px;border:0;background:transparent;resize:none;font-size:18px;line-height:1.78;caret-color:var(--pine);outline:none!important;scroll-margin:18px}
+      textarea::placeholder{font-size:17px;color:#879089;opacity:1}
+      .limits{border-top:1px solid #e6e8e0;padding:13px 0 18px}
+      .primary{width:100%;font-size:17px;font-weight:600;background:var(--pine);color:white;border-radius:10px;height:57px;gap:14px;letter-spacing:.06em}
+      .primary svg:not(.jacket svg){width:24px;transition:transform .24s}
+      .demo{margin:14px auto 0;display:flex;width:max-content;color:var(--pine)}
+      .demo svg:not(.jacket svg){width:18px;height:18px}
+      .owner{display:flex;gap:5px;align-items:center;color:var(--muted);font-size:13px;margin-bottom:12px}
+      #error:not(:empty){color:var(--accent);margin:0 0 12px;font-size:14px}
+      #output{min-width:0;overflow-wrap:anywhere;scroll-margin-top:18px}
+      .showcase,#output.results>.space{gap:16px;min-height:41px}
+      .showcase::after{content:"";order:1;flex:1;height:1px;background:var(--line)}
+      .showcase small{order:2}
+      .library{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(15px,2.35vw,34px);padding:24px 1.5% 33px .7%;container-type:inline-size}
+      .jacket{display:block;overflow:hidden;position:relative;isolation:isolate;aspect-ratio:164/232;border-radius:2px 5px 5px 2px;box-shadow:0 11px 13px -9px #1a201f87,3px 3px 3px #362e2419,3px 0 #fff9e9,4px 0 #c8bba1,inset 0 0 0 1px #0001;background:#b94730;color:#fff1cb}
+      .jacket::before,.jacket::after{content:"";position:absolute;inset:0;pointer-events:none}
+      .jacket::before{background:repeating-linear-gradient(26deg,#fff2ba08 0 .5px,transparent .7px 2px);z-index:1}
+      .jacket::after{background:linear-gradient(90deg,#0c0b0b3d,transparent 2%,#fff4c723 3%,#16090340 5%,#ffffff15 6%,transparent 11%,transparent 98%,#19090921);z-index:2}
+      .jacket svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+      .jacket b,.jacket i{position:absolute;font-family:var(--song);writing-mode:vertical-rl;font-style:normal;font-weight:600;line-height:1}
+      .jacket b{top:10%;right:11%;font-size:5.15cqw;letter-spacing:.18em}
+      .jacket i{top:11%;right:34%;font-size:2.15cqw;letter-spacing:.15em}
+      .jade{background:#23544f}
+      .wine{background:#28374e;color:#f8dfac}
+      .wine b,.wine i{writing-mode:initial;left:6%;right:0;top:26%;font:500 4.34cqw/1.06 Georgia,"Times New Roman",serif;letter-spacing:-.024em}
+      .wine em{font-size:.72em}
+      .wine i{top:84%;font:italic 2.61cqw Georgia,serif;letter-spacing:.02em}
+      .suggestions{border-top:1px solid var(--line);display:flex;gap:6%;align-items:center;flex-wrap:wrap;padding-top:15px}
+      .suggestions small{margin-right:1%}
+      .ex{color:var(--pine);display:inline-flex;gap:5px;align-items:center}
+      .ex::after{content:"↗";color:#74897d;font-size:.92em}
+      .note{font-size:15px;line-height:1.8;color:var(--muted);margin-top:9px}
+      #output.results>h2,#output.results>.space{border-bottom:1px solid var(--line);padding:0 0 15px}
+      article{padding:19px 0 15px}
+      article+article{border-top:1px solid var(--line)}
+      .tag,.series-by,.selection{font-size:14px;font-weight:500;color:var(--pine)}
+      .tag{display:inline-flex;align-items:center;gap:7px}
+      .tag::before{content:"";background:currentColor;width:6px;height:6px;border-radius:50%}
+      .retry .tag{color:var(--accent)}
+      .done .tag::before{width:13px;height:7px;border-radius:0;background:transparent;border:solid currentColor;border-width:0 0 2px 2px;transform:rotate(-45deg) translateY(-2px)}
+      .ready{margin-top:9px}
+      .ready>b{font-size:clamp(24px,2.3vw,32px);line-height:1.45}
+      .ready .note{margin-top:5px}
+      .filegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(45%,185px),1fr));gap:12px;margin:22px 0 9px}
+      .filegrid a{background:var(--pine);position:relative;color:white;display:flex;align-items:center;justify-content:center;flex-direction:column;min-height:91px;overflow:hidden;border-radius:10px;gap:3px;padding:10px 3px}
+      .filegrid a.pdf{background:#354960}
+      .filegrid strong{font:600 18px/1.5 system-ui,sans-serif;letter-spacing:.035em}
+      .filegrid svg{width:19px;height:19px}
+      .filegrid small{font-size:13px;color:#ffffffdf}
+      .filegrid a[aria-busy=true]{cursor:progress}
+      .filegrid a::after{content:"";position:absolute;bottom:0;left:0;height:4px;width:var(--received,0%);background:#f2cb83;transition:width .3s}
+      nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+      nav:not(:empty){margin-top:12px}
+      article nav button{min-height:40px;color:var(--pine)}
+      article.done nav{display:inline-flex;margin-right:15px}
+      article nav [data-action=retry]{order:-1;border-radius:8px;background:var(--pine);color:white;padding:0 16px}
+      .confirm-card{padding:16px 0;display:flex;justify-content:space-between;align-items:center;gap:13px}
+      .confirm-card+.confirm-card{border-top:1px solid var(--line)}
+      .confirm-card b{font-size:17px;font-weight:600}
+      .confirm-card .note{font-size:14px;margin:4px 0 0}
+      .confirm-card button{color:var(--pine);font-size:14px;font-weight:600}
+      .card.confirm-card button{flex:none;white-space:nowrap;border-radius:8px;padding:11px 13px;background:#e4ede5}
+      .works .confirm-card{padding:0}
+      .works button{width:100%;display:flex;gap:13px;text-align:left;align-items:center;padding:15px 0}
+      .ordinal{color:#73847a;font-size:13px}
+      .workname{flex:1;font-size:16px}
+      .pick{white-space:nowrap;font-size:13px}
+      .empty{padding:65px 10px;text-align:center}
+      .empty b{font-size:23px}
+      .scanner{text-align:center;padding:29px 0 4px}
+      .openbook{display:flex;justify-content:center;align-items:end;gap:4px;height:44px;margin:0 auto 22px}
+      .openbook i{width:9px;height:37px;border-radius:1px;background:var(--pine);border-block:3px double #faf3d9;animation:pick 1.7s ease-in-out infinite}
+      .openbook i:nth-child(2){height:31px;background:#ba5336;animation-delay:.23s}
+      .openbook i:nth-child(3){height:41px;animation-delay:.46s}
+      .openbook i:nth-child(4){height:32px;background:#b4915d;rotate:-12deg;margin-left:4px;animation-delay:.69s}
+      @keyframes pick{0%,48%,100%{transform:none}24%{transform:translateY(-10px)}}
+      .route{display:flex;gap:5px;margin-bottom:23px}
+      .route span{flex:1;color:#707b75;border-top:2px solid #dcdfd7;padding-top:10px;font-size:13px;white-space:nowrap}
+      .route .reached,.route .current{color:var(--pine);border-color:var(--pine)}
+      .route .current{font-weight:600}
+      .hint{color:var(--muted);font-size:14px;margin-top:4px}
+      @media(hover:hover){
+        #shelf:hover,.demo:hover,nav button:not([data-action=retry]):hover,.ex:hover,#clear:not(:disabled):hover{color:var(--accent)}
+        .primary:hover,.card.confirm-card button:hover,article nav [data-action=retry]:hover{background:var(--deep);color:white}
+        .primary:hover svg{transform:translateX(4px)}
+        .jacket:hover{transform:translateY(-6px) rotate(-1.5deg);box-shadow:2px 17px 19px -10px #1e241d88,3px 0 #fff9e9,4px 0 #c8bba1}
+        .filegrid a:hover{transform:translateY(-2px);box-shadow:0 9px 18px -9px #1f473e85}
+        .works button:hover{color:var(--accent)}
+      }
+      @media(max-width:1040px){
+        main{padding-inline:36px}
+        .hero{min-height:224px}.hero p{font-size:15px;max-width:45%}
+        section{gap:40px}
+        .library{gap:20px;padding-top:31px}
+        .wine b{font-size:4.1cqw}
+        .card.confirm-card{flex-wrap:wrap}
+        .suggestions{gap:13px}
+        form{padding:19px 22px}
+        textarea{height:126px}
+        .route span{font-size:12px}
+      }
+      @media(max-width:760px){
+        main{padding:0 6vw 48px}
+        header{height:68px;gap:11px}
+        .brand{font-size:19px;gap:6px}
+        header .brand svg:not(.jacket svg){width:30px;height:30px}
+        .channel{font-size:11px;letter-spacing:.025em;padding-left:10px}
+        #shelf{font-size:13px;gap:4px}
+        #shelf svg:not(.jacket svg){width:17px;height:17px}
+        .hero{min-height:167px;padding:24px 0 26px}
+        h1{font-size:clamp(30px,8.2vw,42px)}
+        .hero p{font-size:13px;max-width:56%;line-height:1.75;margin-top:10px}
+        #landscape{width:min(108%,480px);right:-6%;height:auto;top:56%;mask-image:linear-gradient(90deg,transparent 49%,#000 67%,#000 93%,transparent)}
+        section{grid-template-columns:1fr;gap:29px}
+        form{padding:14px 18px 18px;border-radius:15px}
+        .formtop label{font-size:16px}
+        textarea{height:103px;font-size:17px;line-height:1.65;padding-top:9px}
+        textarea::placeholder{font-size:15px}
+        .limits{padding:10px 0 14px}
+        .limits small{font-size:12px}
+        .primary{height:50px;font-size:16px}
+        .demo{margin-top:7px}
+        h2{font-size:22px}
+        .library{padding:15px 1.2% 23px 0;gap:5.7%}
+        .suggestions{padding-top:9px;justify-content:space-between;gap:5px}
+        .suggestions small,.showcase small{font-size:12px}
+        .ex,.demo,#clear{font-size:13px}
+        .ex::after{font-size:12px}
+        .route span{font-size:11px}
+        .filegrid a{min-height:84px}
+        .filegrid small{font-size:12px}
+        .filegrid{gap:8px}
+        .card.confirm-card{flex-wrap:nowrap}
+        .card.confirm-card button{font-size:13px;padding:10px}
+        .note{font-size:14px}
+        .scanner{padding-top:22px}
+      }
+      @media(min-width:1041px) and (max-width:1150px){
+        .hero p{font-size:15px;max-width:46%}
+      }
+      @media(max-width:375px){
+        .channel{display:none}
+        .hero p{font-size:12px;max-width:59%}
+        .ex::after{display:none}
+        .card.confirm-card{flex-wrap:wrap}
+        .route span{font-size:10px}
+      }
+      @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <button id="home" class="brand" aria-label="找一切首页">
+          <svg viewBox="0 0 42 42" aria-hidden="true" fill="none">
+            <g stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.8 35C15 30 8.2 29 3.5 29V9.5M21 35C27 30 33 29 38.5 29V9.5"/>
+              <path d="M21 29C17 25 12 24 8.6 23.5V5.7C14 6.2 18 8.2 21 11c3-2.8 7.4-4.8 12.4-5.3v17.8C29.6 24 25 25 21 29Zm0-18v18"/>
+            </g>
+            <path d="M25.4 4 30 2.4v13.2l-2.3-1.1-2.3 2.8z" fill="#bc543b"/>
+          </svg>找一切
+        </button>
+        <span class="channel">电子书检索</span>
+        <button id="shelf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg><span></span></button>
+      </header>
+      <div class="hero">
+        <canvas id="landscape" width="2060" height="564" aria-hidden="true"></canvas>
+        <h1>今天想读什么？</h1>
+        <p>书名、作者或一段情节都可以。<wbr>找到后下载 PDF 或 EPUB。</p>
+      </div>
+      <section>
+        <div class="search">
+          <form>
+            <div class="space formtop">
+              <label for="query"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="m16 16 5 5"/></svg>找书</label>
+              <button id="clear" type="button">清空</button>
+            </div>
+            <textarea id="query" aria-label="书名、作者、ISBN 或情节" maxlength="1800" placeholder="比如《三体》、刘慈欣，或是&#10;“那本有三个太阳的科幻小说”"></textarea>
+            <div class="space limits"><small>每行一本，最多 10 本</small><small id="counter"></small></div>
+            <!-- private --><label class="owner"><input type="checkbox" id="personal" checked>公开来源缺书时使用个人下载额度</label><!-- /private -->
+            <p id="error" role="alert"></p>
+            <button class="primary">开始找书<svg viewBox="0 0 26 20" aria-hidden="true"><path d="M2 10h21m-7.5-7.5L23 10l-7.5 7.5"/></svg></button>
+          </form>
+          <button class="demo" id="multi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v15M9 4v15m5-14 5 14M4 8h5m6 1 4-1"/></svg>用示例书单试一试</button>
+          <!-- private --><p id="meter" class="optional"></p><!-- /private -->
+        </div>
+        <div id="output" aria-live="polite"></div>
+      </section>
+    </main>
+    <script src="/flow.js"></script>
+    <script>
+      (async()=>{
+      const $ = (q) => document.querySelector(q),
+        out = $("#output"),
+        input = $("textarea");
+      // A deterministic ink landscape. Paint once and scale with the page.
+      function landscape() {
+        const c=$("#landscape").getContext("2d");
+        if(!c)return;
+        c.scale(2,2);
+        let seed=966;
+        const rnd=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
+        const line=(a,b,x,y,col,w=1)=>{
+          c.beginPath();c.moveTo(a,b);c.lineTo(x,y);c.lineWidth=w;c.strokeStyle=col;c.stroke();
+        };
+        const dot=(x,y,r,col)=>{c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill()};
+        const fade=(y,h,a,b)=>{
+          const v=c.createLinearGradient(0,y,0,h);v.addColorStop(0,a);v.addColorStop(1,b);return v;
+        };
+        dot(663,85,33,"#c46547");
+        for(let i=0;i<3400;i++){
+          const r=33*Math.sqrt(rnd()), a=rnd()*6.28;
+          dot(663+r*Math.cos(a),85+r*Math.sin(a),rnd()*.75,"#f3d6b82d");
+        }
+        function ridge(pts,base,ink,fog,trees) {
+          let heights=[];
+          function edge(x,y,u,v){
+            if(u-x<2){heights[x]=y;return}
+            const m=Math.floor((u+x)/2);
+            const h=(y+v)/2+(rnd()-.5)*Math.pow(u-x,.73)*1.05;
+            edge(x,y,m,h);edge(m,h,u,v);
+          }
+          for(let i=1;i<pts.length;i++)edge(...pts[i-1],...pts[i]);
+          c.beginPath();c.moveTo(pts[0][0],base);
+          heights.forEach((y,x)=>c.lineTo(x,y));
+          c.lineTo(pts[pts.length-1][0],base);c.closePath();
+          c.fillStyle=fade(Math.min(...pts.map(p=>p[1])),base,ink,fog);c.fill();
+          c.save();c.clip();
+          heights.forEach((y,x)=>{
+            for(let j=0;j<3;j++) {
+              let h=rnd()*(base-y), r=rnd();
+              line(x,y+h*.25,x-r*10,y+h,rnd()>.46?"#f4f5e915":"#0b39370b",rnd()*2);
+            }
+          });
+          c.restore();
+          if(!trees)return;
+          heights.forEach((y,x)=>{
+            if(rnd()>.42 || y>base-2)return;
+            const h=(.15+rnd()**2)*trees;
+            line(x,y+1,x,y-h,ink,.45);
+            for(let i=0;i<6;i++){
+              const sy=y-h+rnd()*.9*h;
+              line(x-h*rnd()*.24,sy+.3,x+h*rnd()*.24,sy-.5,ink,.3+rnd());
+            }
+          });
+        }
+        ridge([[80,198],[201,165],[275,160],[346,117],[386,135],[456,81],[522,121],[572,109],[680,147],[741,109],[820,81],[941,108],[1030,78]],190,"#a1b1a5","#f6f5ec",0);
+        ridge([[112,205],[286,176],[379,138],[455,151],[539,103],[613,141],[654,128],[725,155],[811,126],[907,77],[952,92],[1030,70]],209,"#718e83","#f2f3eb",0);
+        ridge([[446,199],[623,180],[719,135],[776,104],[808,112],[914,40],[997,95],[1030,84]],213,"#52756c","#ebede6",4);
+        ridge([[248,210],[332,162],[376,175],[435,156],[492,183],[570,194],[617,214]],217,"#6c8e80","#e4eae1",5);
+        ridge([[588,217],[693,199],[738,176],[767,181],[807,145],[875,126],[933,93],[995,120],[1030,110]],224,"#264f4b","#bed0c4",7);
+        ridge([[745,221],[804,201],[856,178],[891,184],[940,149],[1008,140],[1030,147]],229,"#143f3c","#567568",13);
+        for(let i=0;i<670;i++){
+          const x=190+840*rnd(),y=211+rnd()*67;
+          if(x>770 && y<229)continue;
+          line(x,y,x+2+rnd()*46,y,"#63827628",rnd()*.95);
+        }
+        for(let i=0;i<75;i++){
+          const x=663+(rnd()-.5)*48, y=210+rnd()*36;
+          line(x,y,x+rnd()*23,y,"#bf664337",rnd());
+        }
+        // A small ferry at the bend of the river.
+        c.fillStyle="#293e37";
+        c.beginPath();c.moveTo(588,227);c.quadraticCurveTo(612,230,646,226);c.lineTo(636,231);c.lineTo(597,231);c.fill();
+        c.beginPath();c.arc(622,228,9,Math.PI,Math.PI*2);c.fill();
+        line(603,226,606,217,"#30453c",2.6);dot(606,215,1.7,"#30453c");line(595,234,611,216,"#30453c",.8);
+        for(let i=0;i<24;i++){const y=232+rnd()*10,x=590+rnd()*42;line(x,y,x+rnd()*20,y,"#263f3538",rnd()+.2)}
+        c.strokeStyle="#2f4940";c.lineWidth=1.35;
+        for(const [x,y,r] of [[507,61,7],[561,74,5],[536,51,9],[528,82,3.4],[485,80,4]]){
+          c.beginPath();c.moveTo(x-r,y-r*.22);c.quadraticCurveTo(x-1,y-1,x,y+2);
+          c.quadraticCurveTo(x+2,y-r*.53,x+r,y-r*.57);c.stroke();
+        }
+      }
+      try{landscape()}catch{ $("#landscape").hidden=true }
+
+      const esc = (str) =>
+        String(str || "").replace(
+          /[&<>"']/g,
+          (x) =>
+            ({
+              "&": "&amp;",
+              "<": "&lt;",
+              ">": "&gt;",
+              '"': "&quot;",
+              "'": "&#39;",
+            })[x],
+        );
+      const isPublic=document.documentElement.dataset.scope==="public";
+      const prefix=isPublic?"/findall":"";
+      const fragment=new URLSearchParams(location.hash.slice(1));
+      let seed=(new URLSearchParams(location.search).get("q")||fragment.get("q"))?.trim().slice(0,180);
+      if(location.hash)history.replaceState(null,"",location.pathname+location.search);
+      // Do not restore old results or credentials from the previous split website.
+      const storeKey=k=>isPublic && k==="last"?"find.site.last":"find."+k;
+      if(isPublic)examples.splice(0,examples.length,"红楼梦\n道德经 EPUB\nPride and Prejudice PDF","刘慈欣","雪人","红楼梦","狂人日记","Pride and Prejudice","西游记","呐喊","道德经");
+      let restoringPrivateLink=false, priorDraft="";
+      function restore(k){
+        try{
+          const rows=JSON.parse(localStorage.getItem(storeKey(k))||"null");
+          if(isPublic && k==="last" && Array.isArray(rows) && rows.length){
+            // The former public-only catalogue stopped before checking any files.
+            // Preserve the query without repeating an acquisition merely on page load.
+            const obsolete=r=>r?.catalogOnly && r.state==="missing" && typeof r.q==="string";
+            if(rows.every(obsolete)){
+              priorDraft=rows.slice(0,10).map(r=>r.q).join("\n");
+              return [];
+            }
+            return rows.map(r=>obsolete(r)?{q:r.q,state:"retry",items:[],message:"书源已更新，可以重新查找。"}:r);
+          }
+          return rows;
+        }catch(_){return null}
+      }
+      let snapshot,
+        showShelf = false;
+      const f = makeFlow(
+        jobTransport(async (method,path,data) => {
+          if(restoringPrivateLink && method==="POST" && path==="/jobs")data={...data,acquire:false,storedOnly:true};
+          const res = await fetch(prefix+path, {
+            method,headers:{"Content-Type":"application/json"},body:JSON.stringify(data),signal:AbortSignal.timeout(15000)
+          });
+          if(res.status===409 || res.status===404)return {expired:true};
+          if(res.status===429)throw Error("busy");
+          if(!res.ok) throw Error();
+          return res.json();
+        }, matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 760,()=>!!$("#personal")?.checked),
+        (data) => {
+          snapshot = data;
+          render();
+        },
+        {
+          get:restore,
+          set(k,v){try{localStorage.setItem(storeKey(k),JSON.stringify(v))}catch(_){}},
+        },
+      );
+      function btn(action, i, text, j = 0) {
+        return (
+          '<button data-action="' +
+          action +
+          '" data-row="' +
+          i +
+          '" data-item="' +
+          j +
+          '">' +
+          text +
+          "</button>"
+        );
+      }
+      async function receiptCall(path,data) {
+        const response=await fetch(prefix+path,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data),signal:AbortSignal.timeout(3200)});
+        if(!response.ok)throw Error("receipt");
+        return response.json();
+      }
+      async function usage(){
+        if(isPublic)return;
+        try{
+          const u=await (await fetch("/usage")).json();
+          $("#meter").textContent="今日已完整接收 "+u.completed+" 次 · 去重后 "+u.distinctFiles+" 份文件 · 测试不收费";
+        }catch(_){}
+      }
+      usage();
+      const transfers=new Map(), labels=new Map();
+      let paused=null;
+      // Only resume an explicit download still shown in this tab. A second
+      // online event cannot start another copy because downloadFile takes paused.
+      window.addEventListener("online",()=>{
+        if(!paused || paused.until<=Date.now())return;
+        const file=Array.from(out.querySelectorAll(".filegrid a")).find(node=>
+          node.dataset.path===paused.path && Number(node.dataset.bytes)===paused.bytes);
+        if(file)downloadFile(file);
+      });
+      function markFile(path,label,pct) {
+        if(label)labels.set(path,{label,pct});else labels.delete(path);
+        out.querySelectorAll(".filegrid a").forEach(node=>{
+          if(node.dataset.path!==path)return;
+          node.querySelector("small").textContent=label || node.dataset.size;
+          node.style.setProperty("--received",(pct||0)+"%");
+          node.setAttribute("aria-busy",String(transfers.has(path)));
+        });
+      }
+      async function downloadFile(a) {
+        const path=a.dataset.path,urlPath=prefix+path,name=a.download;
+        if(transfers.has(path))return;
+        const bytes=Number(a.dataset.bytes),fmt=name.split(".").pop().toUpperCase();
+        const previous=paused?.path===path && paused.bytes===bytes && paused.until>Date.now()?paused:null;
+        if(previous)paused=null;
+        const state=previous || {path,bytes,buffers:[],offset:0};
+        const progress=()=>Math.floor(100*state.offset/bytes);
+        transfers.set(path,true);
+        markFile(path,"正在下载 "+progress()+"%",progress());
+        let label,pct=0;
+        try {
+          const ticket=state.ticket || await startTransfer(receiptCall,path,"web");
+          state.ticket=ticket;
+          const getPart=async(start,end)=>{
+            const res=await fetch(urlPath,{headers:{...ticket.headers,Range:"bytes="+start+"-"+end},signal:AbortSignal.timeout(45000)});
+            if([404,410].includes(res.status))throw Error("expired");
+            if(res.status!==206 || res.headers.get("Content-Range")!=="bytes "+start+"-"+end+"/"+bytes)throw Error("range");
+            return res.arrayBuffer();
+          };
+          const append=block=>{ticket.add(block);state.buffers.push(block);state.offset+=block.byteLength};
+          await receiveFile({format:fmt,bytes},getPart,append,
+            n=>markFile(path,n===100?"正在校验":"正在下载 "+n+"%",n),
+            bytes>2*1024*1024?1024*1024:128*1024,5,state.offset);
+          const confirm=ticket.verify();
+          const blob=new Blob(state.buffers,{type:fmt==="PDF"?"application/pdf":"application/epub+zip"});
+          const url=URL.createObjectURL(blob),link=document.createElement("a");
+          link.href=url;link.download=name;document.body.append(link);link.click();link.remove();
+          setTimeout(()=>URL.revokeObjectURL(url),60000);
+          label="已完成 · "+a.dataset.size;
+          pct=100;
+          confirm().then(usage);
+        }catch(e){
+          if(e.message==="expired"){f.expire(path);return;}
+          // Only a contiguous prefix already fed to this ticket's hash can be resumed.
+          // Keep one unfinished file in memory. Never persist reading data to disk.
+          if(e.message==="incomplete" && state.offset>0 && state.offset<bytes && state.offset<=181000000){
+            if(paused)markFile(paused.path);
+            paused=state;
+            const until=state.until=Date.now()+300000;
+            setTimeout(()=>{if(paused?.path===path && paused.until===until){paused=null;markFile(path)}},300000);
+            pct=progress();
+            label="已收 "+pct+"% · 点击继续";
+          }else{
+            label=e.message==="digest"?"校验失败 · 重新下载":"未完成 · 点击重试";
+          }
+        }finally{
+          transfers.delete(path);
+          markFile(path,label,pct);
+        }
+      }
+      function files(list) {
+        if (!list || !list.length) return "";
+        return '<div class="filegrid">'+list.filter(f=>/^\/files\/(?:[a-f0-9]{64}\.(?:pdf|epub)|d2l-pytorch\.pdf)$/.test(f.path)).map(f=>{
+          const live=labels.get(f.path),size=(f.pages?f.pages+' 页 · ':'')+(f.bytes>=1000000?(f.bytes/1e6).toFixed(1)+' MB':f.size);
+          return '<a class="'+f.format.toLowerCase()+'" href="'+esc(prefix+f.path)+'" data-size="'+esc(size)+'" data-path="'+esc(f.path)+'" data-bytes="'+esc(f.bytes)+'" download="'+esc(f.name)+'" aria-label="下载 '+esc(f.name)+'" aria-busy="'+transfers.has(f.path)+'" style="--received:'+(live?.pct||0)+'%"><strong><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>'+esc(f.format)+'</strong><small>'+esc(live?.label||size)+'</small></a>';
+        }).join("")+'</div>';
+      }
+      function option(t,i,j,intent) {
+        return '<div class="card confirm-card"><div><b>'+esc(t.title)+'</b><p class="note">'+esc(t.note)+'</p>'+
+          (t.isbn?'<p class="stamp">ISBN '+esc(t.isbn)+'</p>':'')+'</div>'+btn("select",i,intent==="pdf"?"改取 PDF　→":intent==="acquire"?"继续取书　→":t.ready?"查看下载　→":"选这本，继续找　→",j)+'</div>';
+      }
+      function works(row,i){
+        const series=row.intent==="series",single=series && row.items.length===1;
+        return '<div class="works'+(series?' series-list':'')+'">'+row.items.map((t,j)=>'<div class="confirm-card"><button data-action="select" data-row="'+i+'" data-item="'+j+'">'+
+          (single?'':'<span class="ordinal">'+String(j+1).padStart(2,"0")+'</span>')+'<span class="workname">'+esc(t.title)+'</span>'+
+          '<span class="pick'+(t.ready?' hasfile':'')+'">'+(t.ready?'查看下载':'找这本')+' →</span></button></div>').join("")+'</div>';
+      }
+      function card(t,action){
+        const note=(t.note||"").split(" · ").filter(x=>x && !["个人阅读","原有 EPUB，PDF 为重排版"].includes(x)).join(" · ");
+        return '<div class="card ready"><b>'+esc(t.title)+'</b>'+
+          (note||t.author?'<p class="note">'+esc(note||t.author)+'</p>':"")+files(t.files)+'<nav>'+action+'</nav></div>';
+      }
+      function trace(r){
+        if(r.state!=="loading")return "";
+        const t=r.trace||publicTrace([]);
+        const receiving=t.phase==="receiving", uploading=t.phase==="upload";
+        const stage=receiving && t.fallback?"已换书源，正在接收文件":receiving?"正在接收文件":uploading?"正在同步到网站":t.reconnecting?"网络有点慢，正在重连":t.phase==="fallback"?"正在换一个书源":t.phase==="compose"?"正在检查正文和目录":t.attempt?"正在核对第 "+t.attempt+" 份文件":t.switching?"正在尝试其他书源":["正在理解你的线索","正在检索书源","正在核对作者和版本","正在准备文件","正在校验文件"][t.step]||"正在找书";
+        const hint=t.phase==="fallback"?"已保留你选择的版本":t.received?(uploading?"已同步 ":"已接收 ")+(t.received/1e6).toFixed(1)+" MB"+(t.total?" / "+(t.total/1e6).toFixed(1)+" MB":" · 大文件需要多一点时间"):uploading?"完成后就能下载":t.reconnecting?"你的查找还在继续":t.phase==="compose"?"整理好以后就能下载":t.switching?"有书源暂时不可用，会继续核对同一本书":t.step>=3?"取回完整文件后会自动校验":t.step===2?"同名作品会请你选择":t.step===1?"找到匹配的文件后，会在这里显示":"先确认要找的作品";
+        return '<div class="scanner"><div class="openbook"><i></i><i></i><i></i><i></i></div><div class="route">'+
+          t.stages.map((name,i)=>'<span class="'+(i<t.step?'reached':i===t.step?'current':'')+'">'+name+'</span>').join("")+
+          '</div><b>'+esc(stage)+'…</b><p class="hint">'+esc(hint)+'</p></div>';
+      }
+      function describe(r){
+        if(r.hintIssue || r.catalogOnly || (r.reason && r.message))return r.message;
+        if(r.state==="missing")return "这次没有找到可下载的 "+(r.requested==="PDF"||r.requested==="EPUB"?r.requested:"PDF 或 EPUB")+"。";
+        if(r.state==="retry")return r.expired?"上次查找已过期，请重新查找。":r.metrics?.acquire_issue==="invalid_file"?"文件没有通过检查，请重新查找。":"这次查找中断了，可以重试。";
+        if(["loading","download"].includes(r.state))return "";
+        return r.message;
+      }
+      function rowView(r,i,count){
+        const done=r.state==="download",msg=describe(r);
+        const status=done?"可以下载了":r.label;
+        const series=r.state==="confirm" && r.intent==="series";
+        const corner=count>1?"第 "+(i+1)+" 本":done && normTitle(r.q)!==normTitle(r.items[0]?.title||"")?"查找「"+esc(r.q.slice(0,32))+"」":"";
+        return '<article class="'+(done?"done":r.state==="retry"?"retry":r.state==="loading"?"loading":"")+'"><div class="space"><span class="tag">'+esc(status)+'</span><small>'+corner+'</small></div>'+
+          (done?'':'<h3>'+esc(r.selected?.title||r.series||(r.writer?r.writer+'的作品':r.q))+'</h3>')+
+          (!done && r.selected?.author?'<div class="selection">已选 · '+esc(r.selected.author)+'</div>':'')+
+          (series?'<div class="series-by">'+esc(r.items[0]?.author)+(r.items.length>1?' · '+r.items.length+' 册可选':'')+'</div>':'')+
+          (msg?'<p class="note">'+esc(msg)+'</p>':"")+trace(r)+
+          (r.state==="confirm" && (r.intent==="author" || series)?works(r,i):r.items.map((t,j)=>r.state==="confirm"?option(t,i,j,r.alternateFormat==="PDF"?"pdf":r.intent):t.files?.length?card(t,btn("save",i,t.saved?"已保存 · 移除":"存到清单",j)):"").join(""))+
+          '<nav>'+(r.prompt && r.state!=="loading"?btn("reset",i,(r.prompt?.intent==="series" || r.prompt?.prompt?.intent==="series")?"换一册":"重新选择"):"")+
+          (r.tryFormat==="PDF"?btn("changeFormat",i,"改找 PDF"):"")+
+          (["confirm","missing","clarify","invalid","conflict","retry"].includes(r.state)?btn("edit",i,r.state==="confirm"?"都不是，补充线索":"修改线索"):"")+
+          (r.canCheck && !r.tryFormat && !r.catalogOnly?btn("retry",i,r.retryLabel):"")+'</nav></article>';
+      }
+      function normTitle(text){return text.replace(/(^|[^a-z])(?:EPUB|PDF)(?![a-z])/ig,"$1").replace(/[《》\s]/g,"")}
+      const banner=`<div class="showcase"><h2>精选书架</h2><small>点击封面找书</small></div>
+      <div class="library">
+        <button class="jacket red" data-action="example" data-row="3" aria-label="查找《红楼梦》曹雪芹">
+          <svg viewBox="0 0 164 232" aria-hidden="true" preserveAspectRatio="none">
+            <path d="M0 147 Q57 105 99 139T176 119V240H0Z" fill="#a03926"/>
+            <g fill="none" stroke="#e0a975" stroke-width=".65" opacity=".85">
+              ${Array.from({length:24},(_,i)=>'<path d="M-12 '+(154+i*4.3)+' Q27 '+(130+i*4.1)+' 68 '+(165+i*2.6)+'T174 '+(135+i*4.3)+'"/>').join('')}
+            </g>
+            <path d="M-2 10Q33 36 45 83T39 154Q43 100 22 67L-8 42ZM37 87Q40 46 78 23Q47 51 43 86M42 132 Q42 97 93 76 Q55 99 42 145" fill="#5e3025"/>
+            ${[[26,39],[44,70],[51,60],[61,40],[74,25],[58,99],[82,83],[35,92],[41,121],[13,55],[66,89]].map(([x,y],i)=>'<g transform="translate('+x+' '+y+')scale('+(i%2?.76:1)+')">'+[0,72,144,216,288].map(a=>'<ellipse transform="rotate('+a+')" cy="-4" rx="3.6" ry="4.6" fill="#f3cf9f"/>').join('')+'<circle r="2.4" fill="#b34227"/></g>').join('')}
+          </svg><b>红楼梦</b><i>曹雪芹</i>
+        </button>
+        <button class="jacket jade" data-action="example" data-row="8" aria-label="查找《道德经》老子">
+          <svg viewBox="0 0 164 232" aria-hidden="true" preserveAspectRatio="none">
+            <circle cx="62" cy="95" r="34" fill="#d9c092"/>
+            <path fill="#32635a" d="M0 135 26 103 39 112 63 87 89 116 102 110 143 152 164 132V232H0Z"/>
+            <path fill="#1d4c48" d="M0 130 33 158 55 139 92 165 151 115 164 119V232H0Z"/>
+            <path fill="#113836" d="M0 145 67 184 89 173 102 184 164 145V232H0Z"/>
+            <g stroke="#d9bf8f" fill="none" stroke-width=".64">
+              ${Array.from({length:14},(_,i)=>'<path d="M-5 '+(169+i*5)+' Q35 '+(151+i*7)+' 78 '+(182+i*3.9)+' T172 '+(164+i*4)+'"/>').join('')}
+              <path d="m32 62 5 2 5-6m5-4 7 2 5-6m-16 24 4 2 6-6"/>
+            </g>
+          </svg><b>道德经</b><i>老子</i>
+        </button>
+        <button class="jacket wine" data-action="example" data-row="5" aria-label="查找 Pride and Prejudice, Jane Austen">
+          <svg viewBox="0 0 164 232" aria-hidden="true" preserveAspectRatio="none">
+            <g stroke="#debe83" fill="none" stroke-width="1">
+              <path d="M17 13h136v206H17zM22 17h126v197H22z" opacity=".65"/>
+              ${[0,1].map(f=>'<g transform="'+(f?'translate(170,0) scale(-1,1)':'')+'"><path d="M84 188C10 177 27 124 58 143S32 176 44 152M80 178C60 180 62 143 82 129M82 46Q25 53 31 23M82 47Q63 4 53 33T78 29"/>'+[[29,38,73],[37,44,48],[50,53,93],[29,149,-35],[32,166,-30],[46,179,-45],[54,184,128],[60,158,-22],[67,149,20],[65,171,-55],[75,139,-30],[45,32,11],[41,135,5]].map(([x,y,a])=>'<path transform="translate('+x+','+y+')rotate('+a+')" d="M0 0Q-8-6 0-13Q8-6 0 0Z" fill="#debe83" stroke="none"/>').join('')+'</g>').join('')}
+              <path d="M80 39 85 26 90 39 85 52zM80 186 85 154 90 186Z"/>
+            </g>
+          </svg><b>Pride <em>and</em><br>Prejudice</b><i>Jane Austen</i>
+        </button>
+      </div><div class="suggestions"><small>试着搜</small>`;
+      function render() {
+        const { rows, saved, finished } = snapshot;
+        out.classList.toggle("results",!!rows.length||showShelf);
+        $("#shelf").setAttribute("aria-pressed",String(showShelf));
+        $("#shelf span").innerText = showShelf
+          ? "返回找书"
+          : "我的清单 · " + saved.length;
+        if (showShelf) {
+          out.innerHTML =
+            "<h2>我的清单</h2>" +
+            (saved
+              .map(
+                (s, i) =>
+                  '<article><span class="tag">' +
+                  esc(s.label) +
+                  " · 保存时</span>" +
+                  card(s.item, btn("refind",i,"重新查找")+btn("drop", i, "移除")) +
+                  "</article>",
+              )
+              .join("") || '<div class="empty"><b>还没有收藏的书</b><p class="note">找到喜欢的书后，点「存到清单」就能在这里查看。</p></div>');
+          return;
+        }
+        if (!rows.length) {
+          out.innerHTML =
+            banner +
+            [1,2,4].map(i=>'<button class="ex" data-action="example" data-row="'+i+'">'+esc(examples[i])+'</button>').join("")+'</div>';
+          return;
+        }
+        const summary=rows.length===1?"":'<small>已处理 '+finished+' / '+rows.length+' 本'+(snapshot.pending?' · '+snapshot.pending+' 本待确认':'')+'</small>';
+        out.innerHTML='<div class="space"><h2>查找结果</h2>'+summary+'</div>'+rows.map((r,i)=>rowView(r,i,rows.length)).join("");
+      }
+      function countRows(){
+        const n=input.value.split(/[；;\n]/).filter(v=>v.trim()).length;
+        $("#counter").textContent=n?n+" / 10":"";
+        $("#clear").disabled=!input.value;
+      }
+      input.addEventListener("input",countRows);
+      async function go() {
+        countRows();
+        showShelf = false;
+        $("#error").textContent = "";
+        try {
+          const waiting = f.search(input.value);
+          if (innerWidth <= 760) out.scrollIntoView({ block: "start" });
+          await waiting;
+        } catch (e) {
+          $("#error").textContent = e.message;
+        }
+      }
+      function example(i) {
+        input.value = examples[i];
+        go();
+      }
+      $("form").onsubmit = (e) => {
+        e.preventDefault();
+        go();
+      };
+      $("#clear").onclick = () => {
+        showShelf = false;
+        input.value = "";countRows();
+        $("#error").textContent = "";
+        f.clear();
+        input.focus();
+      };
+      $("#multi").onclick = () => example(0);
+      $("#shelf").onclick = () => {
+        showShelf = !showShelf;
+        render();
+        if (innerWidth <= 760) out.scrollIntoView();
+      };
+      $("#home").onclick = () => {
+        showShelf = false;
+        render();
+        input.focus();window.scrollTo({top:0});
+      };
+      out.onclick = (e) => {
+        const file=e.target.closest(".filegrid a");
+        if(file && file.dataset.bytes){e.preventDefault();downloadFile(file);return;}
+        const b = e.target.closest("button");
+        if (!b) return;
+        const { action, row, item } = b.dataset;
+        if(action==="refind"){
+          const saved=snapshot.saved[+row];
+          input.value=saved.item.title || saved.query;
+          go();
+        }else if(action==="edit"){
+          const qs=snapshot.rows.map(r=>r.q);
+          input.value=qs.join("\n");countRows();
+          const at=qs.slice(0,+row).reduce((n,s)=>n+s.length+1,0);
+          input.focus(); input.setSelectionRange(at,at+qs[+row].length);input.scrollIntoView({block:"center"});
+        }else if(action==="changeFormat"){
+          const sync=input.value.trim()===snapshot.rows.map(r=>r.q).join("\n");
+          f.changeFormat(+row);
+          if(sync)input.value=snapshot.rows.map(r=>r.q).join("\n");countRows();
+        }else if (action === "example") example(+row);
+        else if (["save", "drop", "select", "reset", "retry"].includes(action)){
+          f[action](+row, +item);
+          if(innerWidth<=760 && ["select","reset","retry"].includes(action)){
+            const card=out.querySelectorAll("article")[+row];
+            if(card && card.getBoundingClientRect().top<0)card.scrollIntoView({block:"start"});
+          }
+        }
+      };
+      if(seed){
+        try {
+          const last=JSON.parse(localStorage.getItem(storeKey("last"))||"[]");
+          if(last.length===1 && ["loading","retry"].includes(last[0].state) && last[0].q===seed && (last[0].jobId||last[0].pendingRequest))seed="";
+        }catch(_){}
+      }
+      if(!seed)f.resume();
+      input.value = seed || priorDraft || snapshot.rows.map((a) => a.q).join("\n");
+      countRows();
+      if(seed){
+        restoringPrivateLink=!isPublic;
+        if(restoringPrivateLink)history.replaceState(null,"",location.pathname);
+        go().finally(()=>{restoringPrivateLink=false});
+      }
+      })().catch(()=>{document.getElementById("error").textContent="页面未能启动，请刷新后重试。"});
+    </script>
+  </body>
+</html>

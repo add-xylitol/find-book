@@ -1,0 +1,1076 @@
+{
+  "0040": {
+    "checksum": "md5:1b4193f7e13f48266448a7d65db70574",
+    "record": "19845927",
+    "size": 3065537,
+    "work": "e76e054c-617d-4004-b68d-54739205df8d"
+  },
+  "0041": {
+    "checksum": "md5:77673f53ca41507dcbffc28f07eb0f73",
+    "record": "19825067",
+    "size": 1901019,
+    "work": "2de0dafa-1843-47cc-a55f-0e557fa87cf9"
+  },
+  "0042": {
+    "checksum": "md5:5ab1713b665f8c95be77105ccb148a4d",
+    "record": "19845957",
+    "size": 4078546,
+    "work": "d6850e99-33ce-4cae-ac7c-bd82cf23432b"
+  },
+  "0043": {
+    "checksum": "md5:0512cb7f499a50407ece19e28e465112",
+    "record": "19845998",
+    "size": 1642636,
+    "work": "1e3ef1d6-a460-4b47-8d14-78c3d18e40c1"
+  },
+  "0045": {
+    "checksum": "md5:09745333f37c1c29c7c6ad36c3decbf5",
+    "record": "19846012",
+    "size": 2241437,
+    "work": "a03ba4d1-1576-41d0-9e8b-d74eccb682e2"
+  },
+  "0046": {
+    "checksum": "md5:752bc8af6e2f75a1ce9d6437ed26034a",
+    "record": "19846014",
+    "size": 1491832,
+    "work": "2c349332-fbfb-41f0-b34a-40ae8423dd4f"
+  },
+  "0047": {
+    "checksum": "md5:1e4fe187038a6dc17056e4a5a6ad745e",
+    "record": "19846046",
+    "size": 2262731,
+    "work": "10ddfb3d-3434-46f8-a3bb-14dfc0ce9591"
+  },
+  "0048": {
+    "checksum": "md5:78fee717b477b16df15c73572e9baa95",
+    "record": "19846106",
+    "size": 3179995,
+    "work": "32e99c61-2352-4a88-bb9a-bd81f113ba1e"
+  },
+  "0050": {
+    "checksum": "md5:2be3f943eede833e36d713f72b5aa280",
+    "record": "19846090",
+    "size": 1096561,
+    "work": "517963d1-a56a-4250-8a07-56743ba60d95"
+  },
+  "0053": {
+    "checksum": "md5:c6219829ce5fc851404bb70e36f5a466",
+    "record": "19846184",
+    "size": 3826034,
+    "work": "4d3adf77-c72b-4b69-bf5a-a042a38a837a"
+  },
+  "0054": {
+    "checksum": "md5:e873cbe9cae6d71eb499c96697744ea8",
+    "record": "19846200",
+    "size": 1596007,
+    "work": "ef5e4013-a46c-4e61-924b-5c95f5f86f8b"
+  },
+  "0055": {
+    "checksum": "md5:9bb5fdde3a36a5d3f337a1681971060f",
+    "record": "19846202",
+    "size": 3211771,
+    "work": "b0d45084-d852-470d-b9f7-4719304f8a56"
+  },
+  "0056": {
+    "checksum": "md5:e5559a79ed1ed9effb48d6a196ac4ed6",
+    "record": "19846204",
+    "size": 3122099,
+    "work": "af162e8a-23ab-49e6-896d-e53b9d6c0039"
+  },
+  "0057": {
+    "checksum": "md5:ecf2158e45b1b05a9f3737830daed5f9",
+    "record": "19846223",
+    "size": 4547411,
+    "work": "7b2a1d77-c7cb-41c2-905c-3910dc764980"
+  },
+  "0059": {
+    "checksum": "md5:1e3d6ceabce24c492d44413530dbb0bd",
+    "record": "19846252",
+    "size": 6670444,
+    "work": "98776400-e985-488d-a3f1-9d88879db3cf"
+  },
+  "0062": {
+    "checksum": "md5:1e45ecedf2e10c69cb0abd9120b1c2c7",
+    "record": "20154917",
+    "size": 5430065,
+    "work": "eb027f72-c08a-4538-911f-8eb3771f2bfd"
+  },
+  "0064": {
+    "checksum": "md5:c4dde80d3cff30dc3ad4cc4f2e716be3",
+    "record": "19846276",
+    "size": 125062917,
+    "work": "defda2f0-1003-419a-8c3c-ac8d0b1abd17"
+  },
+  "0065": {
+    "checksum": "md5:c87db023580a62ad0bf0ebd90b1062bc",
+    "record": "19824937",
+    "size": 6532482,
+    "work": "2ac39072-546d-4747-8d07-fd7a35e3f453"
+  },
+  "0066": {
+    "checksum": "md5:750e028818021fe881dba3f36ca6dd0d",
+    "record": "19846298",
+    "size": 2318293,
+    "work": "5d109328-6090-4754-ade6-2c981800a4a5"
+  },
+  "0067": {
+    "checksum": "md5:e0c801e054824ac502e1d2b525e912b1",
+    "record": "19846565",
+    "size": 62319283,
+    "work": "f47b7d98-56cb-4d8c-a313-0d0e09d06352"
+  },
+  "0068": {
+    "checksum": "md5:a288b9102a6f4ce20308bcdf1912a947",
+    "record": "19846336",
+    "size": 41137744,
+    "work": "e5ade02a-2f32-495a-b879-98b54df04c0a"
+  },
+  "0069": {
+    "checksum": "md5:94cbd9760e0ae784a663dd464a5a005a",
+    "record": "19846434",
+    "size": 8767790,
+    "work": "a93b05df-4265-4be8-9101-2bcebac859eb"
+  },
+  "0071": {
+    "checksum": "md5:f70b7e73d81f4a34e975e8b3b29a7a6e",
+    "record": "19846440",
+    "size": 1748157,
+    "work": "71d2f379-5ebe-4f20-a125-89c567ca336e"
+  },
+  "0073": {
+    "checksum": "md5:6566163d3f8a9c290654af9b499ff8fa",
+    "record": "19846687",
+    "size": 2567044,
+    "work": "a292bc0f-f026-4759-acd0-da081c2b9f1d"
+  },
+  "0074": {
+    "checksum": "md5:912ab0efec59b8cf38d769a7b6a6c788",
+    "record": "19847832",
+    "size": 28279108,
+    "work": "b7790cae-1901-446e-b529-b5fe393d8061"
+  },
+  "0076": {
+    "checksum": "md5:4d137b8803676723fb131329e5f15112",
+    "record": "19846874",
+    "size": 5852841,
+    "work": "e5bb9f8f-7ea5-48c2-917c-43677e2608d3"
+  },
+  "0078": {
+    "checksum": "md5:c1d9d0be76255c0d43586f5cc76c843b",
+    "record": "19846850",
+    "size": 2022319,
+    "work": "7b23dbc9-0b00-4016-bdfe-1e09c07292c2"
+  },
+  "0081": {
+    "checksum": "md5:453773e6361efda9e9cdeaec49d76692",
+    "record": "19846768",
+    "size": 4741281,
+    "work": "98d053d6-dcc2-409a-8841-9f19920b49ee"
+  },
+  "0084": {
+    "checksum": "md5:fc69fc0bff4ee91ec653141bdba0b99d",
+    "record": "19846382",
+    "size": 4725744,
+    "work": "fad3128f-945a-43a9-9f27-b696521c0386"
+  },
+  "0085": {
+    "checksum": "md5:dd1a3316972bbaf9a63e6d7a67260b5c",
+    "record": "19846357",
+    "size": 12941334,
+    "work": "83b7409e-f076-4598-965e-9e15615be247"
+  },
+  "0087": {
+    "checksum": "md5:bd06a249355bf4551fdad54410b7fc18",
+    "record": "19846402",
+    "size": 980316,
+    "work": "6010b178-c36c-4f77-8e10-ca850eba2d55"
+  },
+  "0090": {
+    "checksum": "md5:2ebbf473b599f88913b992ec49a209f1",
+    "record": "19846622",
+    "size": 4640531,
+    "work": "e0fe9894-a235-4425-ab5c-9964b9dca34e"
+  },
+  "0091": {
+    "checksum": "md5:96dc5dc0ce45b7f47c022094c518e9e9",
+    "record": "19846541",
+    "size": 1436232,
+    "work": "4e32c230-e711-4e32-a5ac-337dc02ea359"
+  },
+  "0092": {
+    "checksum": "md5:d558d804512f0dc23c533e30cb8ba9c0",
+    "record": "19847011",
+    "size": 30749621,
+    "work": "594ddcb6-2363-47c8-858e-76af2283e486"
+  },
+  "0093": {
+    "checksum": "md5:6ff12223b722642991a5654fba2465cb",
+    "record": "19846585",
+    "size": 3208996,
+    "work": "1692a92d-f86a-4155-9e6c-16f38586b7fc"
+  },
+  "0094": {
+    "checksum": "md5:32c3ca50b01a6a36409e007c66698e4a",
+    "record": "19846715",
+    "size": 45670313,
+    "work": "d58f3e57-88c2-44ed-8b57-89cf2790973a"
+  },
+  "0095": {
+    "checksum": "md5:058316eb903a1789f119c149835bfc52",
+    "record": "19846679",
+    "size": 6420887,
+    "work": "43d96298-a683-4098-9492-bba1466cb8e0"
+  },
+  "0096": {
+    "checksum": "md5:f2fd42ea2945a0393a98be293c493763",
+    "record": "19846628",
+    "size": 2872663,
+    "work": "0a273bfc-0d28-4613-b618-2092f4df6a69"
+  },
+  "0099": {
+    "checksum": "md5:b2fc2fc93de762399b934e539b9bd689",
+    "record": "19846661",
+    "size": 1547750,
+    "work": "41aed95c-de6c-4b37-b533-fe79af56cf82"
+  },
+  "0100": {
+    "checksum": "md5:ab4c62bd39a2f0824962ad56ef1ac5e0",
+    "record": "19846774",
+    "size": 3064294,
+    "work": "61608ed1-e6aa-41e8-a05d-d6888114e2b3"
+  },
+  "0101": {
+    "checksum": "md5:b145f9adb111e66b681673b15523a5c3",
+    "record": "19846822",
+    "size": 3268109,
+    "work": "3047a8b4-d669-4067-8b8a-c908c348c408"
+  },
+  "0102": {
+    "checksum": "md5:90b5a81638611fb6b1e03688d650b237",
+    "record": "19846736",
+    "size": 2345635,
+    "work": "9845c8a9-b283-4cb8-8961-d41e5fe795f1"
+  },
+  "0103": {
+    "checksum": "md5:b5c825360c2848acd6a1ca3dca832997",
+    "record": "19846785",
+    "size": 4093202,
+    "work": "ac95136f-f19d-44fe-a3a1-621212381cec"
+  },
+  "0104": {
+    "checksum": "md5:86b73cc6dad53abf9b659f35961de463",
+    "record": "19847085",
+    "size": 2099532,
+    "work": "721fc7c9-7531-40cd-9e59-ab1bef5fc261"
+  },
+  "0105": {
+    "checksum": "md5:560dc90603aceb8ef6e63cc9a1a2dac2",
+    "record": "19846762",
+    "size": 3918555,
+    "work": "94989779-bf80-4ccd-bece-fa963eb025ac"
+  },
+  "0106": {
+    "checksum": "md5:79aafa0b1438f6f8103a06c68d2684ec",
+    "record": "19846764",
+    "size": 1977797,
+    "work": "9cae11f4-2e65-4d4e-b44a-70fb190fc620"
+  },
+  "0107": {
+    "checksum": "md5:5fc76ca461adf7f60ac3a4328665e3dd",
+    "record": "19847219",
+    "size": 4120193,
+    "work": "23651a20-a26e-4253-b0a9-c8b5bf1409c7"
+  },
+  "0111": {
+    "checksum": "md5:bf1baf62197432a550a4a34e9540f011",
+    "record": "20154911",
+    "size": 143700362,
+    "work": "a097a036-44ea-43d0-9d00-58619be354a4"
+  },
+  "0112": {
+    "checksum": "md5:f2b04ff9d1d384385881e9711cd556b5",
+    "record": "19846940",
+    "size": 2024671,
+    "work": "df7eb598-914a-49eb-9cbd-9766bd06be84"
+  },
+  "0113": {
+    "checksum": "md5:4c33240ad0a936818ab814efddecfc56",
+    "record": "19846952",
+    "size": 1550930,
+    "work": "1f0a2f4f-7a52-46d4-88af-c652a579272e"
+  },
+  "0114": {
+    "checksum": "md5:4ee96b65a001a0b7ec0b85891ab6c253",
+    "record": "19847231",
+    "size": 5392814,
+    "work": "711883c2-5b8d-498e-a7e0-9525bcf95a00"
+  },
+  "0115": {
+    "checksum": "md5:03e8ab9d9cd725c2c1f1e27d06fe092c",
+    "record": "19847105",
+    "size": 30404554,
+    "work": "2ce85fcb-0438-4f80-b8f7-29b84c0ddd87"
+  },
+  "0116": {
+    "checksum": "md5:392d91a366e740459f3e1f8e00edbe9c",
+    "record": "19846882",
+    "size": 3916076,
+    "work": "c699f257-f3e4-4c98-9a3f-741c6a40b62a"
+  },
+  "0117": {
+    "checksum": "md5:1a1feca8d8fa668c2d577898336f0496",
+    "record": "19846972",
+    "size": 5034401,
+    "work": "7e1baee7-9aa3-47b2-b857-2c8296051c5c"
+  },
+  "0118": {
+    "checksum": "md5:7f861b41c300a47453227a1b74229d0a",
+    "record": "19847199",
+    "size": 2689710,
+    "work": "abc9a8e0-7d7d-4486-8033-440787623635"
+  },
+  "0119": {
+    "checksum": "md5:4473cfb841d0fdafb37aa36ff3f9668f",
+    "record": "19847145",
+    "size": 4162095,
+    "work": "a69522bd-1a8b-4414-b2d8-674512bf0235"
+  },
+  "0120": {
+    "checksum": "md5:a3a171b3a38981fd73d6bf30d2a8162a",
+    "record": "19847213",
+    "size": 6735882,
+    "work": "ca9bf45b-fa62-4b06-af91-c7e5bda64622"
+  },
+  "0121": {
+    "checksum": "md5:3a0eadd3887688efb60ef14f6fbfb608",
+    "record": "19847044",
+    "size": 2145839,
+    "work": "fb11be21-658a-4c62-be2a-87f92d10d234"
+  },
+  "0122": {
+    "checksum": "md5:718766ed544f37c1b1cc9582ba2e7400",
+    "record": "19847120",
+    "size": 7884846,
+    "work": "50516c2a-154e-4758-9b94-586987af2b7f"
+  },
+  "0123": {
+    "checksum": "md5:762f653b1184434c4ca1985ed62f9c68",
+    "record": "19846956",
+    "size": 3408157,
+    "work": "fff33c6a-ed8c-49b5-af9d-5a7fca366bc4"
+  },
+  "0124": {
+    "checksum": "md5:64d69285fb6321df266c9dc9eec77064",
+    "record": "19847072",
+    "size": 98136143,
+    "work": "545f9f42-87c0-415e-9086-eee27925c85b"
+  },
+  "0125": {
+    "checksum": "md5:04b1fceaa8a46afe2c129541515ad6c9",
+    "record": "19846999",
+    "size": 3255025,
+    "work": "f76ab190-35f4-4136-86dd-d7fa02ccaebb"
+  },
+  "0128": {
+    "checksum": "md5:2a451fd22b61ec69d274626631bbf7ef",
+    "record": "19847050",
+    "size": 5269074,
+    "work": "b31e5110-ca42-4c5b-a9a3-e0a415ce1efe"
+  },
+  "0129": {
+    "checksum": "md5:4dbcc9cd69d5ee5667846304e8fb1bfa",
+    "record": "19847179",
+    "size": 4023096,
+    "work": "27a32643-96a0-45d6-9bc9-dbfa76d2fe00"
+  },
+  "0130": {
+    "checksum": "md5:c164d4e5a3a83a67e3afb53626290544",
+    "record": "19847157",
+    "size": 2416297,
+    "work": "e5a383b0-3295-4027-986e-cc71e52db1d3"
+  },
+  "0132": {
+    "checksum": "md5:705c3f6864c3b05692d13b802afca99b",
+    "record": "19847298",
+    "size": 15102342,
+    "work": "dbaff6fe-49a1-4c7a-8dfb-79f298714014"
+  },
+  "0135": {
+    "checksum": "md5:419a2a0568b3796cc12004c41cb2611d",
+    "record": "19824931",
+    "size": 6928975,
+    "work": "dec04488-faa2-4a6a-a431-6d8fc75fd086"
+  },
+  "0138": {
+    "checksum": "md5:f8c3b9307c75388a7d9ab06323fbfe8a",
+    "record": "19825037",
+    "size": 4875996,
+    "work": "67a02374-4e51-43b5-830b-c85e4c3a7b08"
+  },
+  "0139": {
+    "checksum": "md5:9500f1272f84bd4afb7029023a9a6dea",
+    "record": "19847274",
+    "size": 1041192,
+    "work": "8e8c0b3e-76eb-4c1c-b335-1a481cec1ae0"
+  },
+  "0140": {
+    "checksum": "md5:4e73b88811d947bba82290dbf3e23b80",
+    "record": "19847353",
+    "size": 4042162,
+    "work": "6c5ac548-c111-48bb-8651-7d3f363b0588"
+  },
+  "0141": {
+    "checksum": "md5:ff63536d2e15eb2976702ce8ffb9c536",
+    "record": "19847421",
+    "size": 2137977,
+    "work": "857a5788-a709-4d56-8607-337c1cabd9a2"
+  },
+  "0142": {
+    "checksum": "md5:3a28748f0eecbd3746c1982eb9ee2f0c",
+    "record": "19847559",
+    "size": 8396775,
+    "work": "535a3525-05af-4b95-800e-37bcdd025244"
+  },
+  "0143": {
+    "checksum": "md5:929082af913c44d3930cbf2848f77387",
+    "record": "19847382",
+    "size": 14553787,
+    "work": "f85d6a40-8ec4-464c-b971-e2e11464ca5f"
+  },
+  "0144": {
+    "checksum": "md5:867982f43b90ccd97427c5c95ebd2dc2",
+    "record": "19847444",
+    "size": 8787346,
+    "work": "7c41fd51-3a22-4ac5-9c82-3406815ef3a9"
+  },
+  "0145": {
+    "checksum": "md5:d26e7c2a924680498c05a045b73e6cad",
+    "record": "19824954",
+    "size": 89185598,
+    "work": "1f591391-7497-4447-8c06-d25006a1b922"
+  },
+  "0146": {
+    "checksum": "md5:d9a9d26b9138d636f022fc42d3d93d26",
+    "record": "19847404",
+    "size": 20914525,
+    "work": "9c231193-af98-4b94-a359-ef7f37bde765"
+  },
+  "0147": {
+    "checksum": "md5:6cb721f4699b46d663487d0f8161be09",
+    "record": "19847450",
+    "size": 88592746,
+    "work": "3cefd24e-f7de-4924-a3fa-35aec836ee62"
+  },
+  "0148": {
+    "checksum": "md5:09985a2dc850fd9fec7469b5558e9129",
+    "record": "19847506",
+    "size": 18926665,
+    "work": "e3bb9423-94a5-4212-8fef-03ce966b44d4"
+  },
+  "0149": {
+    "checksum": "md5:d7abc5e049ae623a224f43c12dc961f2",
+    "record": "19847580",
+    "size": 12430290,
+    "work": "91119ad0-f1ef-4a59-bff5-ea3621a25dd9"
+  },
+  "0150": {
+    "checksum": "md5:3d7fbe4ff27b220c13f06722585d272e",
+    "record": "19847635",
+    "size": 21621444,
+    "work": "a795aafb-d189-4d15-8e64-b9a3fbfa8e09"
+  },
+  "0151": {
+    "checksum": "md5:2494009af28b48bc1588156de743f4f8",
+    "record": "19847681",
+    "size": 13397652,
+    "work": "3083819d-1084-418a-85d4-4f71c2fea139"
+  },
+  "0152": {
+    "checksum": "md5:912b966740496278d31c47bbd28197a9",
+    "record": "19847590",
+    "size": 24552330,
+    "work": "528e4526-42e4-4e68-a0d5-f74a285c35a6"
+  },
+  "0153": {
+    "checksum": "md5:19e4b84de172a0926b9f8a33d77e0904",
+    "record": "19847674",
+    "size": 38063106,
+    "work": "ba5a5ee9-4e89-414c-9f6f-f861d983bf25"
+  },
+  "0154": {
+    "checksum": "md5:cb2e30e9caad7fadbfd13def6390c6e6",
+    "record": "19848520",
+    "size": 13308834,
+    "work": "bf6e850b-a520-4e9a-94fb-56228455f988"
+  },
+  "0155": {
+    "checksum": "md5:744dc1b259e654fe2eead8eb1c1ac129",
+    "record": "19847482",
+    "size": 2904927,
+    "work": "ab3a9d7f-c9b9-42bf-9942-45f68b40bcd6"
+  },
+  "0156": {
+    "checksum": "md5:05577b433528a489eea2c3536719cbd0",
+    "record": "19824910",
+    "size": 3159024,
+    "work": "7e753cbc-c74b-4214-a565-2300f544be77"
+  },
+  "0157": {
+    "checksum": "md5:2b64dd6be7146708ca7bee4fdb7d2d1f",
+    "record": "19847621",
+    "size": 7790645,
+    "work": "bc253bff-cf00-433d-89a2-031500b888ff"
+  },
+  "0159": {
+    "checksum": "md5:d016390299e0ad827a75d504d7e06508",
+    "record": "19847689",
+    "size": 15116392,
+    "work": "78a7423c-aa99-4441-9d96-bab65065a32c"
+  },
+  "0161": {
+    "checksum": "md5:90e257c0fa941f3a7c96b8040bd41edd",
+    "record": "19847724",
+    "size": 3209160,
+    "work": "4dda5bc2-7368-4dcb-b982-c314cfc00c5f"
+  },
+  "0162": {
+    "checksum": "md5:f282199431804b80edfb5db98fa97fd4",
+    "record": "19847796",
+    "size": 156920943,
+    "work": "d619b261-c2c2-48cf-a644-c0606b13692b"
+  },
+  "0163": {
+    "checksum": "md5:95b4a59a67abb8eed1b519853abf0c68",
+    "record": "19848145",
+    "size": 9857295,
+    "work": "151cad12-4981-4bbe-923f-f65c9c2c6eb0"
+  },
+  "0164": {
+    "checksum": "md5:1bc9f917cad9903ff51c18a4e2563505",
+    "record": "19848263",
+    "size": 5795615,
+    "work": "e47bf0e6-1baf-4119-b845-2f69decc6859"
+  },
+  "0167": {
+    "checksum": "md5:1062d008d5a276744034dca37e464ca2",
+    "record": "19824985",
+    "size": 14049414,
+    "work": "92b5a6a0-36c4-4a98-8840-1716d374ad69"
+  },
+  "0168": {
+    "checksum": "md5:71eb1f1477a44d6ca02e83817639a0bf",
+    "record": "19847790",
+    "size": 6090880,
+    "work": "78a7527f-9f48-4d5a-a85f-4c1f52daa381"
+  },
+  "0169": {
+    "checksum": "md5:eba74decfa6d573106042212cca6d10b",
+    "record": "20154909",
+    "size": 5098697,
+    "work": "62d82013-26de-4f5b-ac9b-f7210abb1eec"
+  },
+  "0171": {
+    "checksum": "md5:a052c15d4dbd5e4338a53f536ce9e733",
+    "record": "19847980",
+    "size": 23786316,
+    "work": "5c55effb-2a3e-4e0d-a46d-edad7830fd8e"
+  },
+  "0172": {
+    "checksum": "md5:16b256c4e928e2346a2e885ad42455f7",
+    "record": "19847744",
+    "size": 48676744,
+    "work": "5a597468-a3eb-4026-b29e-eb93b8a7b0d6"
+  },
+  "0174": {
+    "checksum": "md5:c56b575d2398066e1160197e51967a75",
+    "record": "19848452",
+    "size": 101151732,
+    "work": "3c91221f-4381-4ff1-bdde-ab7aa4fe3daf"
+  },
+  "0177": {
+    "checksum": "md5:9fc1e1e7a823f38212c71e7f3ffacfa6",
+    "record": "19847885",
+    "size": 56339009,
+    "work": "296c6880-6212-48d2-b327-2c13b6e28d5f"
+  },
+  "0178": {
+    "checksum": "md5:456b13f3576d82aa2f924a6f441aae6d",
+    "record": "19847902",
+    "size": 6206863,
+    "work": "24689aa7-af74-4238-ad75-a9469f094068"
+  },
+  "0180": {
+    "checksum": "md5:7515760b4a759cf570d316bb42fec602",
+    "record": "19848830",
+    "size": 11132529,
+    "work": "1535743d-3e4a-4f91-b5bd-f79c6a07751d"
+  },
+  "0181": {
+    "checksum": "md5:c92f15ee11302508ae071e3ce6a1f096",
+    "record": "19847950",
+    "size": 1868139,
+    "work": "fc088d17-bab2-4bfa-90bc-b320760c6c97"
+  },
+  "0182": {
+    "checksum": "md5:3db9e9f540484ec2097eb6d579a2dd4e",
+    "record": "19847926",
+    "size": 1769564,
+    "work": "9fc774fa-3a18-42d8-89e3-b5a23d822dd6"
+  },
+  "0185": {
+    "checksum": "md5:268dac6cefd35bbe186d59e618023506",
+    "record": "19847938",
+    "size": 24456725,
+    "work": "2b63a26d-0db1-4200-983f-8b69d9821d8b"
+  },
+  "0187": {
+    "checksum": "md5:4f99cd62992c85c6e19b542207aa5cb5",
+    "record": "19847998",
+    "size": 19322816,
+    "work": "bc907159-c6ee-46be-8feb-c959d7140b8a"
+  },
+  "0188": {
+    "checksum": "md5:f3c9f4135ea47a42ff4c40cec6f82775",
+    "record": "19848341",
+    "size": 35769402,
+    "work": "0229f930-1e01-40b8-b4a8-03ab57624ced"
+  },
+  "0189": {
+    "checksum": "md5:973c07997d4f33a0295b8c5621f7c17e",
+    "record": "19847971",
+    "size": 29664870,
+    "work": "1549f31d-4783-4a63-a050-90ffafd77328"
+  },
+  "0190": {
+    "checksum": "md5:28ff13d577962fd58d27131e5d39c747",
+    "record": "19848051",
+    "size": 10816607,
+    "work": "78813578-b073-48f2-9f5f-847037d644dc"
+  },
+  "0192": {
+    "checksum": "md5:c3d0add21ab2074b13e0cdb79fc189ca",
+    "record": "19848071",
+    "size": 7364882,
+    "work": "912c2731-3ca1-4ad9-b601-5d968da6b030"
+  },
+  "0193": {
+    "checksum": "md5:a1b70f7dd81d6c9c520697e47daecb65",
+    "record": "19848203",
+    "size": 6496153,
+    "work": "b190b3c5-88c0-4e4a-939a-26995b7ff95c"
+  },
+  "0194": {
+    "checksum": "md5:01eacc54e901246266c322e7b3c99112",
+    "record": "19848143",
+    "size": 6387836,
+    "work": "0ea95332-4f93-4238-ba37-11c31c63a40c"
+  },
+  "0195": {
+    "checksum": "md5:501371d389155683267fab78e03178a5",
+    "record": "19847996",
+    "size": 7308018,
+    "work": "81fd0c37-9aa1-4e3d-ae06-1d52e2c87d86"
+  },
+  "0196": {
+    "checksum": "md5:30873eedec0b8a3b498c8b76ed11c75c",
+    "record": "19848191",
+    "size": 13450010,
+    "work": "e8fbf422-7c23-4314-96c4-ec93b546f004"
+  },
+  "0197": {
+    "checksum": "md5:7a12c5674b51bd52f350eacc6ae59f52",
+    "record": "19848183",
+    "size": 6385037,
+    "work": "35941026-43eb-496f-b560-2c21a6dbbbfc"
+  },
+  "0199": {
+    "checksum": "md5:97b6b9c22d1d5ff6f0770f70397d5fc3",
+    "record": "19848566",
+    "size": 11063832,
+    "work": "15c4038a-863a-4ce6-ab9e-2674ead655c3"
+  },
+  "0200": {
+    "checksum": "md5:e5fdb5a631c673429ec318263f193a15",
+    "record": "19848544",
+    "size": 12046864,
+    "work": "4455a769-d374-4eed-8e6a-84c220757c0d"
+  },
+  "0202": {
+    "checksum": "md5:fb9d51a3fa02baaf063f0009749f9687",
+    "record": "19848608",
+    "size": 40793209,
+    "work": "9e8b481c-615e-4c16-bffb-222652dc079c"
+  },
+  "0203": {
+    "checksum": "md5:a3169ce04ba24876a83584b56fef73e1",
+    "record": "19848358",
+    "size": 17984666,
+    "work": "78bbcc00-a336-4eb6-b4b5-0c57beec0295"
+  },
+  "0205": {
+    "checksum": "md5:74a6e9a728197df7582ebf02f890845c",
+    "record": "19848382",
+    "size": 5271741,
+    "work": "9c6c8c83-8efc-402b-8ebe-872f4230b305"
+  },
+  "0206": {
+    "checksum": "md5:5fa45da17d4c388cedea870b40f6aea1",
+    "record": "19848269",
+    "size": 14628562,
+    "work": "6c86acc9-89a0-4b17-bcdd-520d33fc4f54"
+  },
+  "0207": {
+    "checksum": "md5:137d6ca712c0662b9bd93efb93409eb3",
+    "record": "19848312",
+    "size": 45968419,
+    "work": "ff10a672-857b-4adb-b6bb-c54104eb277d"
+  },
+  "0208": {
+    "checksum": "md5:49c01b569b3c8c1cbb90ae6ddec70e9a",
+    "record": "19824934",
+    "size": 69841339,
+    "work": "3dbfa65a-ed33-46b5-9105-c5694c9c6bab"
+  },
+  "0209": {
+    "checksum": "md5:5b8dc30b4cce791ebf3b6d3feccfad07",
+    "record": "19848622",
+    "size": 6476306,
+    "work": "cd8be6da-bcc3-48fa-8e32-16d508617513"
+  },
+  "0212": {
+    "checksum": "md5:5d15dc2aa8610044ada1eb7d0b354024",
+    "record": "19848540",
+    "size": 5975106,
+    "work": "101eb7c2-f15f-41f9-b53a-dfccd4b28301"
+  },
+  "0213": {
+    "checksum": "md5:e3780d35a7f2c91d8e218f1f74c0760d",
+    "record": "19848778",
+    "size": 52581140,
+    "work": "55f121ce-5da4-4b87-b96f-90d768850551"
+  },
+  "0214": {
+    "checksum": "md5:bc7f8c46f090cdfcf3a08e9372a07b37",
+    "record": "19848399",
+    "size": 44515271,
+    "work": "5b542db8-c128-48ff-a48c-003c95eaca25"
+  },
+  "0215": {
+    "checksum": "md5:bff96c6cf9158a117dd430fa1488a73c",
+    "record": "19848211",
+    "size": 14307373,
+    "work": "e8709199-42c9-48b2-b127-1ffc6b1b7a6f"
+  },
+  "0216": {
+    "checksum": "md5:f7571de1f125be57096d798d9eba7751",
+    "record": "19848666",
+    "size": 3905193,
+    "work": "2ceb72f2-ddde-45a7-84a9-27523849f8f5"
+  },
+  "0218": {
+    "checksum": "md5:933d83317ad27ed815924353a805644f",
+    "record": "19848516",
+    "size": 50307977,
+    "work": "25a2f70a-832d-4c8d-b28f-75f838b6e171"
+  },
+  "0219": {
+    "checksum": "md5:d622e9539915b691af2ffb4c932302ed",
+    "record": "19848784",
+    "size": 43031617,
+    "work": "1312613f-e01a-499a-b0d0-7289d5b9013d"
+  },
+  "0220": {
+    "checksum": "md5:ad85ad1143bddcff51560099fa683508",
+    "record": "19848390",
+    "size": 67964167,
+    "work": "e5ba6be6-72ee-479e-812f-2d6e588e1a3c"
+  },
+  "0221": {
+    "checksum": "md5:c2d3dbf8f6508318e2dde2cb5e173499",
+    "record": "19848504",
+    "size": 16333436,
+    "work": "2453ebf2-1189-485c-a0a6-2aa2e6d4f17e"
+  },
+  "0222": {
+    "checksum": "md5:c193fba6bdfb4d048614015847605615",
+    "record": "19848336",
+    "size": 5855932,
+    "work": "b59def35-5712-44ed-8490-9073ab1c6cdc"
+  },
+  "0223": {
+    "checksum": "md5:ef25f5cf479a7a4880259ccc8d603f51",
+    "record": "19848478",
+    "size": 5304618,
+    "work": "7fe53b7d-a76c-4257-ad4f-e9cc0f7297c1"
+  },
+  "0225": {
+    "checksum": "md5:41daba97f043a39ac00c06bbd442615b",
+    "record": "19848552",
+    "size": 29302967,
+    "work": "39aafd68-dc83-4951-badf-d1f146a38fd4"
+  },
+  "0226": {
+    "checksum": "md5:a43db06d075b2588c807794325c6dbe0",
+    "record": "19848630",
+    "size": 28140385,
+    "work": "fdeb2a1b-af39-4165-889d-cc7a5a31d5fa"
+  },
+  "0227": {
+    "checksum": "md5:26406913d494f3453f1cb37b63608ad2",
+    "record": "19848600",
+    "size": 2711745,
+    "work": "f58f1508-85e4-47ec-93a7-66a7fb694dae"
+  },
+  "0229": {
+    "checksum": "md5:260e034a458ae04f7bc36b374b15d0ac",
+    "record": "19848562",
+    "size": 9908236,
+    "work": "77577544-6a20-414c-b752-caa819978656"
+  },
+  "0232": {
+    "checksum": "md5:5660bc02def4b0943b0630a93dc29cf1",
+    "record": "19848734",
+    "size": 6577286,
+    "work": "672517b6-6b6d-4447-ac2f-06ee8238e484"
+  },
+  "0234": {
+    "checksum": "md5:c2408fcbc5745e0ff5f82fe9751a0a2e",
+    "record": "19848594",
+    "size": 12535361,
+    "work": "4c68161b-5e01-4fde-9ca7-31da46ab9962"
+  },
+  "0235": {
+    "checksum": "md5:6664162d17d2b6b882e98841a8d47bd0",
+    "record": "19848824",
+    "size": 5932939,
+    "work": "0ddeb731-9a49-4c5a-b1b2-e2f97b0a2181"
+  },
+  "0236": {
+    "checksum": "md5:6583d1cb7e7718fbeeaaec0f329b7fac",
+    "record": "19848558",
+    "size": 10487566,
+    "work": "00ad5bb9-299a-406a-89dd-dcaf9d436b50"
+  },
+  "0238": {
+    "checksum": "md5:14949601b628c9735c85427802bfc52f",
+    "record": "19848728",
+    "size": 4714123,
+    "work": "69c69fef-ab46-45ab-96d5-d7c4e5d4bce4"
+  },
+  "0239": {
+    "checksum": "md5:a19c8a3952fddc81404935f9afb65d5f",
+    "record": "19848798",
+    "size": 81206181,
+    "work": "43291d43-a02b-489f-8c3e-f281c557862f"
+  },
+  "0240": {
+    "checksum": "md5:a1d72e17d24ba9af096b204b400860a0",
+    "record": "19848712",
+    "size": 15162093,
+    "work": "6090bfc8-3143-4599-b0dd-17705f754e8c"
+  },
+  "0241": {
+    "checksum": "md5:6e08b5ff8e277bc33a1b53804e8d4541",
+    "record": "19848895",
+    "size": 7130415,
+    "work": "d2982949-7f7c-4527-8a55-6e4115adee99"
+  },
+  "0243": {
+    "checksum": "md5:7701c0a17611741a663a93c6c49d57cf",
+    "record": "19848764",
+    "size": 12042158,
+    "work": "b6e54855-16d6-492a-9ac5-a3d22a3a0fde"
+  },
+  "0244": {
+    "checksum": "md5:9b11fb3ed551290d115bb89801c2ece7",
+    "record": "19848957",
+    "size": 14397762,
+    "work": "773bfb1f-565d-4481-af24-ed882c584d64"
+  },
+  "0247": {
+    "checksum": "md5:2ede843f388d1d31d36fa0b445df112e",
+    "record": "19849028",
+    "size": 43413370,
+    "work": "60ca9f14-9160-4674-b20b-cb35778ea983"
+  },
+  "0248": {
+    "checksum": "md5:138017910e7ff19ae69fc15a88433a2b",
+    "record": "19848792",
+    "size": 6476600,
+    "work": "664931f6-27ca-4409-bb47-5642ca60117e"
+  },
+  "0249": {
+    "checksum": "md5:782b1ccc046e77b385eebaa1aaaf0488",
+    "record": "19848746",
+    "size": 3091847,
+    "work": "53591faf-c78d-43c4-938d-bdab951e875e"
+  },
+  "0250": {
+    "checksum": "md5:0c590714fdef4c5361861df95f2cab96",
+    "record": "19848752",
+    "size": 21758876,
+    "work": "703bbdfe-d984-4807-8a80-26a196cfd0f0"
+  },
+  "0251": {
+    "checksum": "md5:2665a3e9359954d7626a454a42dce93b",
+    "record": "19850370",
+    "size": 12703727,
+    "work": "15df404f-ab6a-491a-8fb0-1293fe105097"
+  },
+  "0252": {
+    "checksum": "md5:7a73d27589a85c6a6bd716ddebd976b9",
+    "record": "19824997",
+    "size": 32349525,
+    "work": "e414ca1b-a7f2-48c7-9adb-549a04711241"
+  },
+  "0253": {
+    "checksum": "md5:3c0cbcd3380aac03ae81e65386596110",
+    "record": "19848862",
+    "size": 12082767,
+    "work": "0d1b85bd-17a8-43c5-8fb0-888895909913"
+  },
+  "0257": {
+    "checksum": "md5:0f5936f3e972cd0255f76de3631c3d8d",
+    "record": "19848940",
+    "size": 6857364,
+    "work": "27def25d-48ad-470d-9fbe-1ddc8376e1cb"
+  },
+  "0258": {
+    "checksum": "md5:9368517ea12a6aa27bd27c638703e8d0",
+    "record": "19848987",
+    "size": 24001041,
+    "work": "d16896b7-691e-4620-9adb-1d7a42c69bde"
+  },
+  "0261": {
+    "checksum": "md5:5024a2a86a173ab7b940453649079ae0",
+    "record": "19848927",
+    "size": 4524766,
+    "work": "9e769634-9a53-4d6f-a9f2-24f2e957f5d9"
+  },
+  "0262": {
+    "checksum": "md5:05d0c9f631a084be4bf88a60f63df234",
+    "record": "19849514",
+    "size": 10463931,
+    "work": "8ed75376-60fc-4921-99b5-db1fa509b79d"
+  },
+  "0264": {
+    "checksum": "md5:0f00bdefa4d664b8ea976fc3fa467b21",
+    "record": "19849040",
+    "size": 11251276,
+    "work": "8b5f00c1-f677-4b40-8835-c1717aabff68"
+  },
+  "0265": {
+    "checksum": "md5:31416e361eb58a25f5e8416c32bd04e5",
+    "record": "19849009",
+    "size": 11610579,
+    "work": "0ca65e36-38be-4ebd-92ab-10e98792da72"
+  },
+  "0267": {
+    "checksum": "md5:213800c9d2cfb96fe2948fd8f3e18d29",
+    "record": "19848968",
+    "size": 14387646,
+    "work": "c79ca878-a17e-4ca5-929f-3b417bcc8d9c"
+  },
+  "0270": {
+    "checksum": "md5:5b407026c8561169cec2bc9158397e59",
+    "record": "22620276",
+    "size": 5106145,
+    "work": "fbe59c80-cbd2-48bc-b067-9365c0902a29"
+  },
+  "0271": {
+    "checksum": "md5:e1ffe1dd0de19c32fc812f891c8fcf5b",
+    "record": "19849170",
+    "size": 13637518,
+    "work": "f5749fc6-fb0d-4195-b984-183f868905e6"
+  },
+  "0275": {
+    "checksum": "md5:404426e3e2958b4d653c9d7756f9056b",
+    "record": "19849181",
+    "size": 3702130,
+    "work": "481a87ba-d5ad-481b-9e95-f578757d50c3"
+  },
+  "0288": {
+    "checksum": "md5:197b802c1b66fbc828d7157dafb36b9e",
+    "record": "19849609",
+    "size": 7412181,
+    "work": "cedb58f1-b88f-476c-b7c8-bc5869a2a6ba"
+  },
+  "0289": {
+    "checksum": "md5:9e51123c5ea2151fc175f437ffaec7b8",
+    "record": "19849540",
+    "size": 6440512,
+    "work": "ef8211a4-1080-455f-926f-79f5ab140fcf"
+  },
+  "0293": {
+    "checksum": "md5:03e26fabff56dd1dfb311fc92b542a83",
+    "record": "19849354",
+    "size": 30448046,
+    "work": "bcef0b82-b5b8-46e4-afb1-72bd42aba8da"
+  },
+  "0298": {
+    "checksum": "md5:febb6af789894c073a8cd505d5efd24e",
+    "record": "19849552",
+    "size": 9599585,
+    "work": "73e2a621-d3c6-486c-b58f-11dd1fe6d948"
+  },
+  "0355": {
+    "checksum": "md5:c60051a38a95767879b7f78b89cbcf32",
+    "record": "19849911",
+    "size": 5727380,
+    "work": "bd95a164-305c-45ac-a67c-e8ed1b5f3ca3"
+  },
+  "0406": {
+    "checksum": "md5:8f180d914b28a74ea3a0bf8efa8ec5cf",
+    "record": "19850394",
+    "size": 6275785,
+    "work": "8e1c56e8-8690-46dd-b605-52d915b3b656"
+  },
+  "0441": {
+    "checksum": "md5:4e69576942b682d4adb60c27966c4832",
+    "record": "19850970",
+    "size": 230679395,
+    "work": "21e8a235-103d-40a1-a488-bba144f862d1"
+  },
+  "0447": {
+    "checksum": "md5:d68b518565778fa1bbd82dce80c5b1dd",
+    "record": "19851069",
+    "size": 62873255,
+    "work": "0fa566ac-0af2-41c3-a425-83c5ea2c5225"
+  },
+  "0448": {
+    "checksum": "md5:6109082005eb23190dd4fadc27973d71",
+    "record": "19851128",
+    "size": 18381846,
+    "work": "67824104-1de5-423a-ba57-6b844d6feef9"
+  },
+  "0451": {
+    "checksum": "md5:c35726ea2d660177552999ce566f0d74",
+    "record": "19851061",
+    "size": 10010857,
+    "work": "ead69e08-8bbd-4f87-a5bf-7d5f3b714899"
+  },
+  "0477": {
+    "checksum": "md5:74dc0b40d0b831263d2d2dac6c43e2ac",
+    "record": "19851202",
+    "size": 9436815,
+    "work": "7ac3a25b-a9f2-4c53-bbb3-b20737bd5bb6"
+  },
+  "0479": {
+    "checksum": "md5:52209c7f67b4d3e9389ab0ac10abbc6b",
+    "record": "19851303",
+    "size": 14184322,
+    "work": "d8684167-c98b-4da0-87ae-0a28e563ec1b"
+  },
+  "0493": {
+    "checksum": "md5:7d8ce297a77b0f430f194922a6be2a81",
+    "record": "19851405",
+    "size": 1422964,
+    "work": "1ee37276-3cfc-4acd-a954-54a5b7cb309b"
+  },
+  "0520": {
+    "checksum": "md5:48c5ab085a3cf79400494a769c5c989a",
+    "record": "20577773",
+    "size": 14216124,
+    "work": "683bb444-ef7b-4b57-960e-178711719d89"
+  }
+}

@@ -1,0 +1,6 @@
+-r findall/requirements-local.txt
+beautifulsoup4>=4.12,<5
+defusedxml>=0.7.1,<1
+opencc-python-reimplemented>=0.1.7,<1
+reportlab>=4.2,<5
+PyMuPDF>=1.25,<2

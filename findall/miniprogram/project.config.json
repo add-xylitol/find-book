@@ -1,0 +1,5 @@
+{
+ "appid":"touristappid","projectname":"findall-books","compileType":"miniprogram",
+ "miniprogramRoot":"./","setting":{"es6":true,"minified":false,"urlCheck":true},
+ "description":"找一切 · 与网站共用 HTTPS 检索和文件交付接口"
+}

@@ -1,6 +1,6 @@
 # 找一切 · 午后书廊
 
-**简体中文** · [English](README.en.md)　｜　[在线找书](https://shengyimoshi.cn/findall/) · [生意模式](https://shengyimoshi.cn/)
+**简体中文** · [English](README.en.md)　｜　[在线找书](https://shengyimoshi.cn/findall/) · [生意模式](https://shengyimoshi.cn/) · [下载猫猫与书廊工程](https://github.com/add-xylitol/find-book/archive/refs/tags/blender-v1.zip)
 
 把一本书的线索交给猫猫。它会跑进书廊，在书架前找书。同名作品有好几本时，它会回头等你选。文件准备好了，它就叼着书回来。
 
